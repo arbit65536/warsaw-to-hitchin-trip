@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warsaw → Hitchin (UK) | Public Transport &amp; Ferry Trip Atlas (Dec 2026)</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet & Chart.js -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-top-row">
+        <span class="pill-badge">Dec 20–22, 2026 • 100% Public Transport &amp; Ferry Atlas</span>
+        <span class="pill-badge pill-docs">EU TRC + UK Visa Ready • No £20 ETA Needed</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Warsaw to Hitchin (UK)<br /><span>Rail, Coach &amp; Ferry Trip Planner</span></h1>
+          <p class="hero-subtitle">
+            Eleven car-free December itineraries using EuroCity/ICE/TER trains, overnight coaches, and foot-passenger Channel or North Sea ferries — including Harwich → Cambridge → Hitchin routes that skip London completely, plus 33-minute Thameslink connections from St Pancras.
+          </p>
+        </div>
+
+        <div class="hero-kpi-grid" id="heroKpis">
+          <div class="kpi-card">
+            <span class="kpi-label">Lowest Total Cost</span>
+            <strong class="kpi-value" id="kpiLowestCost">€170</strong>
+            <span class="kpi-sub">Option 4 • Coach + Victoria + Hitchin</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Skips London Completely</span>
+            <strong class="kpi-value" id="kpiSleeperCost">€337</strong>
+            <span class="kpi-sub">Option 1 • Harwich → Cambridge ~09:55</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Bruges or Vieux-Lille</span>
+            <strong class="kpi-value" id="kpiBrugesCost">€316 / €322</strong>
+            <span class="kpi-sub">Options 2 &amp; 5 • + 33m Thameslink</span>
+          </div>
+          <div class="kpi-card kpi-urgent">
+            <span class="kpi-label">Foot-Passenger Rule</span>
+            <strong class="kpi-value">90m Cutoff</strong>
+            <span class="kpi-sub">P&amp;O Calais–Dover online only</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Interactive Global Controls Bar -->
+    <section class="controls-bar card" aria-label="Public Transport Estimator Controls">
+      <div class="controls-header">
+        <div>
+          <h2>Live Fare &amp; Schedule Estimator</h2>
+          <p>Switch currency, booking price window, traveler count (sharing twin hotel rooms / Stena cabins), and departure date.</p>
+        </div>
+        <button type="button" class="btn-outline" id="resetControlsBtn">Reset Defaults</button>
+      </div>
+
+      <div class="controls-grid">
+        <div class="control-group">
+          <label>Currency</label>
+          <div class="segmented" id="currencyToggle" role="group" aria-label="Currency">
+            <button type="button" data-currency="EUR" class="active">EUR (€)</button>
+            <button type="button" data-currency="PLN">PLN (zł)</button>
+            <button type="button" data-currency="GBP">GBP (£)</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="bookingTierSelect">Ticket Booking Window</label>
+          <select id="bookingTierSelect">
+            <option value="advance">Advance Saver (-15%)</option>
+            <option value="midDec" selected>Mid-Dec Typical (Base)</option>
+            <option value="lastMinute">Last-Minute Peak (+30%)</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label>Travelers</label>
+          <div class="segmented" id="travelersToggle" role="group" aria-label="Travelers">
+            <button type="button" data-travelers="1" class="active">1</button>
+            <button type="button" data-travelers="2">2</button>
+            <button type="button" data-travelers="3">3</button>
+            <button type="button" data-travelers="4">4</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label>Departure Date</label>
+          <div class="segmented" id="departureToggle" role="group" aria-label="Departure Date">
+            <button type="button" data-dep="2026-12-20" class="active">Sun Dec 20</button>
+            <button type="button" data-dep="2026-12-21">Mon Dec 21</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Map & Route Selector -->
+    <section class="atlas-section" aria-label="Interactive Route Map and Options">
+      <div class="section-head">
+        <div>
+          <h2>Transit Map &amp; Option Explorer (11 Routes)</h2>
+          <p>Click any option card to isolate its rail lines, coach segments, and ferry crossing. Use the top-right map control to switch free Esri Street / OpenStreetMap / Terrain layers or toggle major Europe &amp; UK cities.</p>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="btn-outline" id="recenterMapBtn">Recenter Europe &amp; UK</button>
+          <button type="button" class="btn-secondary" id="compareAllBtn">Show All 11 Routes</button>
+        </div>
+      </div>
+
+      <div class="filter-sort-bar">
+        <div class="filter-pills" id="routeFilterPills" role="group" aria-label="Filter route options">
+          <button type="button" data-filter="all" class="active">All 11 Options</button>
+          <button type="button" data-filter="rail">100% Rail + Ferry</button>
+          <button type="button" data-filter="coach">Coach + Ferry</button>
+          <button type="button" data-filter="sleeper">North Sea Sleeper</button>
+          <button type="button" data-filter="budget">Best Value (&le; &euro;345)</button>
+        </div>
+
+        <div class="sort-control">
+          <label for="sortRoutesSelect">Sort By</label>
+          <select id="sortRoutesSelect">
+            <option value="default" selected>Option Order (#1–#11)</option>
+            <option value="cost-asc">Cost: Low &rarr; High</option>
+            <option value="cost-desc">Cost: High &rarr; Low</option>
+            <option value="time-asc">Time: Fastest Door-to-Door</option>
+            <option value="time-desc">Time: Longest / Most Leisurely</option>
+            <option value="transit-asc">Transit + Ferry Time: Shortest</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="atlas-grid">
+        <div class="route-cards-col" id="routeCardsContainer"></div>
+
+        <div class="map-col card">
+          <div id="tripMap" aria-label="Interactive public transport map from Warsaw to London"></div>
+          <div class="map-legend">
+            <span class="legend-item"><i class="line-solid"></i> Rail Corridor</span>
+            <span class="legend-item"><i class="line-coach"></i> Long-Distance Coach</span>
+            <span class="legend-item"><i class="line-dashed"></i> Sea Ferry Crossing</span>
+            <span class="legend-item"><i class="dot-major"></i> Major Europe &amp; UK Cities</span>
+            <span class="legend-item"><i class="dot-skipped"></i> Excluded Overnight Cities</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Analytics Charts -->
+    <section class="charts-section" aria-label="Cost and Time Visualizations">
+      <div class="section-head">
+        <div>
+          <h2>Cost &amp; Time Breakdown</h2>
+          <p>Side-by-side comparison of train/coach tickets, ferry crossings, hotels, meals, and hours in transit vs. scenic stopovers.</p>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="card chart-card">
+          <div class="chart-title-row">
+            <h3>Estimated Total Cost Breakdown</h3>
+            <span class="chart-hint" id="costChartHint">1 traveler • Mid-Dec Typical</span>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="costChart"></canvas>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="chart-title-row">
+            <h3>Time Allocation (Hours)</h3>
+            <span class="chart-hint">Rail/Coach Transit vs. Ferry/Border vs. Stopover Rest</span>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="timeChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Day-by-Day Itinerary Explorer -->
+    <section class="itinerary-section card" aria-label="Detailed Itinerary Explorer">
+      <div class="itinerary-top">
+        <div>
+          <h2>Day-by-Day Itinerary Explorer</h2>
+          <p>Includes station transfer notes, port shuttles, and CET → GMT timezone shift across the Channel or North Sea.</p>
+        </div>
+        <div class="itinerary-tabs" id="itineraryTabs" role="tablist"></div>
+      </div>
+
+      <div id="itineraryContent"></div>
+    </section>
+
+    <!-- Side-by-Side Comparison Matrix -->
+    <section class="comparison-section card" aria-label="Side-by-Side Route Matrix">
+      <div class="section-head">
+        <div>
+          <h2>Side-by-Side Comparison Matrix</h2>
+          <p>All eleven public-transport options compared across Warsaw departures, transfers, ferry crossings, total budget, and Hitchin arrival times.</p>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="comparison-table" id="comparisonTable">
+          <thead>
+            <tr>
+              <th>Option</th>
+              <th>Depart Warsaw</th>
+              <th>Modes &amp; Transfers</th>
+              <th>Overnight Stops</th>
+              <th>Transit / Ferry Hours</th>
+              <th>Ferry Crossing</th>
+              <th>Est. Total</th>
+              <th>Per Person</th>
+              <th>Hitchin Arrival &amp; Hub</th>
+              <th>Ratings</th>
+            </tr>
+          </thead>
+          <tbody id="comparisonBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Personalized Pre-Trip Checklist -->
+    <section class="checklist-section card" aria-label="Public Transport, EU TRC, and UK Visa Checklist">
+      <div class="checklist-header">
+        <div>
+          <h2>Pre-Trip Checklist (Public Transport, EU TRC &amp; UK Visa)</h2>
+          <p>Essential border documents, port-to-rail shuttles, and advance ferry rules. Progress saves locally in your browser.</p>
+        </div>
+        <div class="progress-wrap">
+          <span id="checklistProgressText">0 / 6 completed</span>
+          <div class="progress-bar">
+            <div class="progress-fill" id="checklistProgressFill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="checklist-grid" id="checklistContainer"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      Warsaw → Hitchin (UK) Public Transport Atlas • Built Dec 12, 2026 • Estimated mid-December fares for PKP/DB rail, FlixBus/Sindbad coaches, Stena Line Dutchflyer, P&amp;O/DFDS ferries, and Great Northern / Thameslink trains to Hitchin.
+    </p>
+  </footer>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close photo">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCredit"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
