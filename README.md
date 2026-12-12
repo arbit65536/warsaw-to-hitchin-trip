@@ -30,3 +30,10 @@ Then open **http://localhost:8080** in your browser.
 9. **Option 9 — Erfurt Medieval Bridge, Arras & Channel Ferry:** Southern rail corridor via Wrocław (skips Berlin!) → Erfurt (N1) → Arras (N2) → direct TER to Calais-Ville → P&O Ferry → HS1 to St Pancras → 33-min Thameslink to Hitchin (~€506, 3D/2N).
 10. **Option 10 — Normandy Rouen & Dieppe–Newhaven Ferry:** Overnight FlixBus Warsaw → Rouen (N2) → 45-min TER to Dieppe → DFDS 4h Foot Ferry → Southern Rail to Victoria → Tube → St Pancras → 33-min train to Hitchin (~€340, 3D/2N).
 11. **Option 11 — UK-Side Overnight in Medieval Canterbury:** Overnight FlixBus Warsaw → Lille → afternoon TER + P&O evening ferry → sleep in Canterbury (N2) → morning HS1 to St Pancras → 33-min Thameslink to Hitchin (~€335, 3D/2N, arrives ~10:40 GMT).
+
+## Phase 2: What to Do from Hitchin (Dec 23–27, 2026) — `hitchin-phase2.html`
+
+Accessible directly from the top navigation bar on `index.html`, Phase 2 plans car-free day trips around Hitchin and London after resting on Dec 22 — specifically designed around **Christmas Eve early trains (~20:00)** and **zero Great Northern / Thameslink trains through Hitchin on Dec 25 & Dec 26**:
+
+- **8 Curated Destinations:** Cambridge (35m direct), Oxford (Ashmolean & Pitt Rivers), Brighton (1h 52m direct Thameslink, Royal Pavilion open Dec 24 till 14:30), Winchester (Cathedral, Round Table & City Mill), Greenwich & London Hidden Museums (Painted Hall open Dec 24 & 26), Ely Cathedral & Stained Glass Museum, St Albans (Roman Verulamium & Norman Cathedral), and Train-Free Christmas/Boxing Day Hitchin & Chiltern Walks.
+- **Interactive Features:** Dec 23–27 Holiday Rail & Museum Calendar filter strip, live GBP/EUR/PLN + UK Railcard (-33%) fare toggle, zero-API-key Leaflet map with clickable lines and route-time popups, 3 ready-made Dec 23–27 mix-and-match itineraries, local photo previews with lightbox, and verified official booking/museum links.

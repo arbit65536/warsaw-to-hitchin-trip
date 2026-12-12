@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phase 2: What to Do from Hitchin (Dec 23–27, 2026) | Day Trips &amp; Hidden Gems</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Phase Switcher Navigation Bar -->
+  <nav class="phase-nav" aria-label="Trip Phase Navigation">
+    <div class="container phase-nav-inner">
+      <a class="phase-brand" href="index.html">Warsaw &rarr; Hitchin Atlas</a>
+      <div class="phase-links">
+        <a href="index.html" class="phase-link">Phase 1: Warsaw &rarr; Hitchin (Dec 20–22)</a>
+        <a href="hitchin-phase2.html" class="phase-link active" aria-current="page">Phase 2: What to Do from Hitchin (Dec 23–27)</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-top-row">
+        <span class="pill-badge">Phase 2 • Dec 23–27, 2026 • Based in Hitchin, Hertfordshire</span>
+        <span class="pill-badge pill-docs">Museums, Hidden Gems &amp; Holiday-Safe Rail Plans</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>What to Do from Hitchin<br /><span>Phase 2: Day Trips, Museums &amp; Hidden Gems</span></h1>
+          <p class="hero-subtitle">
+            Resting on Dec 22, then exploring the best historic cities, unique museums, and coastal/countryside gems around Hitchin and London from Dec 23 to Dec 27 — carefully timed around Christmas Eve early trains and zero Hitchin trains on Dec 25 &amp; 26.
+          </p>
+        </div>
+
+        <div class="hero-kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Easiest Direct Hop</span>
+            <strong class="kpi-value">35 min</strong>
+            <span class="kpi-sub">Cambridge • Direct Great Northern</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Direct to the Sea</span>
+            <strong class="kpi-value">1h 52m</strong>
+            <span class="kpi-sub">Brighton • 0-Change Thameslink</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Prime Museum Days</span>
+            <strong class="kpi-value">Dec 23 &amp; 27</strong>
+            <span class="kpi-sub">Oxford, Cambridge &amp; Winchester open</span>
+          </div>
+          <div class="kpi-card kpi-urgent">
+            <span class="kpi-label">UK Holiday Rail Alert</span>
+            <strong class="kpi-value">Dec 25 &amp; 26</strong>
+            <span class="kpi-sub">No Hitchin trains — rest &amp; local walks!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Dec 23–27 Holiday Status Calendar Strip -->
+    <section class="card controls-bar" aria-label="Dec 23 to 27 UK Holiday Rail and Museum Calendar">
+      <div class="controls-header">
+        <div>
+          <h2>Dec 23–27 UK Holiday Rail &amp; Museum Calendar</h2>
+          <p>Great Northern &amp; Thameslink shut down early on Dec 24 (~20:00) and run <strong>no trains through Hitchin on Dec 25 &amp; Dec 26</strong>. Click any day below to filter matching options!</p>
+        </div>
+        <div class="phase2-mini-controls">
+          <div class="segmented" id="p2CurrencyToggle" role="group" aria-label="Currency">
+            <button type="button" data-currency="GBP" class="active">GBP (£)</button>
+            <button type="button" data-currency="EUR">EUR (€)</button>
+            <button type="button" data-currency="PLN">PLN (zł)</button>
+          </div>
+          <label class="railcard-toggle">
+            <input type="checkbox" id="railcardToggle" />
+            <span>UK Railcard (-33% trains)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="calendar-strip" id="holidayCalendarStrip"></div>
+    </section>
+
+    <!-- Interactive Day-Trip Map & Destination Explorer -->
+    <section class="atlas-section" aria-label="Interactive Hitchin Day-Trip Map">
+      <div class="section-head">
+        <div>
+          <h2>Day-Trip Map from Hitchin (8 Options)</h2>
+          <p>Click any rail/trail line or destination card to see exact travel time, return fare, open dates, and hidden museum highlights.</p>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="btn-outline" id="p2ResetBtn">Show All 8 Places</button>
+        </div>
+      </div>
+
+      <div class="filter-sort-bar">
+        <div class="filter-pills" id="p2DateFilterPills" role="group" aria-label="Filter by date">
+          <button type="button" data-date="all" class="active">All Days (Dec 23–27)</button>
+          <button type="button" data-date="dec23">Wed Dec 23</button>
+          <button type="button" data-date="dec24">Thu Dec 24 (Xmas Eve)</button>
+          <button type="button" data-date="dec25">Fri Dec 25 (Xmas Day)</button>
+          <button type="button" data-date="dec26">Sat Dec 26 (Boxing Day)</button>
+          <button type="button" data-date="dec27">Sun Dec 27</button>
+        </div>
+
+        <div class="sort-control">
+          <label for="p2SortSelect">Sort By</label>
+          <select id="p2SortSelect">
+            <option value="default" selected>Recommended Order</option>
+            <option value="time-asc">Travel Time: Shortest First</option>
+            <option value="cost-asc">Return Fare: Lowest First</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="atlas-grid">
+        <div class="route-cards-col" id="p2CardsContainer"></div>
+
+        <div class="map-col card">
+          <div id="phase2Map" aria-label="Interactive map of day trips from Hitchin"></div>
+          <div class="map-legend">
+            <span class="legend-item"><i class="line-solid"></i> Rail Day Trip from Hitchin</span>
+            <span class="legend-item"><i class="line-coach"></i> Local Bus / Trail (No London Rail Needed)</span>
+            <span class="legend-item"><i class="dot-major"></i> Hitchin Station Base</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Suggested 5-Day Mix-and-Match Plans (Dec 23–27) -->
+    <section class="card itinerary-section" aria-label="Suggested 5-Day Plans">
+      <div class="itinerary-top">
+        <div>
+          <h2>3 Ready-Made Dec 23–27 Itineraries</h2>
+          <p>Pre-checked against real Christmas museum closures and Great Northern / Thameslink holiday timetables. Click any day to inspect that destination below.</p>
+        </div>
+        <div class="itinerary-tabs" id="scheduleTabs" role="tablist"></div>
+      </div>
+      <div id="scheduleContent"></div>
+    </section>
+
+    <!-- Detailed Destination & Hidden Gems Explorer -->
+    <section class="card itinerary-section" id="p2DetailSection" aria-label="Destination Museums and Hidden Gems Explorer">
+      <div class="itinerary-top">
+        <div>
+          <h2>Museums, Hidden Gems &amp; Practical Guide</h2>
+          <p>Handpicked museums, architectural treasures, local pubs, holiday opening notes, and verified booking links.</p>
+        </div>
+        <div class="itinerary-tabs" id="p2DetailTabs" role="tablist"></div>
+      </div>
+      <div id="p2DetailContent"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      Phase 2: What to Do from Hitchin (Dec 23–27, 2026) • <a href="index.html">Back to Phase 1: Warsaw &rarr; Hitchin Trip Atlas</a>
+    </p>
+  </footer>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close photo">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCredit"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="phase2-data.js"></script>
+  <script src="phase2-app.js"></script>
+</body>
+</html>

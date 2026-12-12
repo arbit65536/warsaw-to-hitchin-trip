@@ -1699,3 +1699,461 @@ p {
     width: 100%;
   }
 }
+
+/* =========================================================
+   Shared Phase Navigation Bar & Phase 2 (What to Do from Hitchin)
+   ========================================================= */
+.phase-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  background: rgba(15, 23, 42, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.phase-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 0;
+  flex-wrap: wrap;
+}
+
+.phase-brand {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f8fafc;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.phase-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.phase-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.04);
+  transition: all 0.15s ease;
+}
+
+.phase-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.phase-link.active {
+  color: #ffffff;
+  background: #0f766e;
+  border-color: #14b8a6;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.35);
+}
+
+.footer a {
+  color: #0f766e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Phase 2 Mini Controls & Railcard Toggle */
+.phase2-mini-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.railcard-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.railcard-toggle input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #0f766e;
+}
+
+/* Dec 23–27 Holiday Calendar Strip */
+.calendar-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.cal-card {
+  text-align: left;
+  font-family: inherit;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem 0.9rem;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.cal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.cal-card.cal-green {
+  border-top: 4px solid #059669;
+}
+
+.cal-card.cal-amber {
+  border-top: 4px solid #d97706;
+}
+
+.cal-card.cal-red {
+  border-top: 4px solid #dc2626;
+  background: #fefefe;
+}
+
+.cal-card.is-active {
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.22);
+  background: #f0fdfa;
+}
+
+.cal-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.cal-card-top strong {
+  font-size: 0.88rem;
+  color: var(--text);
+}
+
+.cal-pill {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+}
+
+.cal-pill-green {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.cal-pill-amber {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.cal-pill-red {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.cal-rail {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.35;
+}
+
+.cal-advice {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* Phase 2 Map Container & Hub Marker */
+#phase2Map {
+  width: 100%;
+  flex: 1;
+  min-height: 620px;
+  z-index: 1;
+}
+
+.hub-pin-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.hub-pin-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #14b8a6;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.45);
+}
+
+.hub-pin-label {
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.35);
+}
+
+.p2-widget-meta {
+  font-size: 11px;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  line-height: 1.35;
+}
+
+/* Phase 2 Card Expanded Preview */
+.p2-card-summary {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.48;
+}
+
+.p2-card-holiday-mini {
+  font-size: 0.79rem;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+  padding: 0.5rem 0.65rem;
+  line-height: 1.4;
+}
+
+.p2-card-gems-preview ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.79rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+/* Suggested 5-Day Schedules */
+.schedule-tagline {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.schedule-days-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.schedule-day-card {
+  text-align: left;
+  font-family: inherit;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--route-color, #0f766e);
+  border-radius: 12px;
+  padding: 0.9rem;
+  background: #ffffff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.schedule-day-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--route-color, #0f766e);
+}
+
+.schedule-day-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.schedule-date-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  background: var(--route-soft, rgba(15, 118, 110, 0.12));
+  color: var(--route-color, #0f766e);
+}
+
+.schedule-fare-mini {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.schedule-day-card h4 {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.schedule-day-card p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  flex: 1;
+}
+
+.schedule-card-foot {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--route-color, #0f766e);
+  margin-top: 0.25rem;
+}
+
+/* Phase 2 Detailed Destination View */
+.p2-banner-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 0.9rem;
+  align-self: start;
+}
+
+.p2-banner-stats span {
+  display: block;
+  font-size: 0.71rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.p2-banner-stats strong {
+  font-size: 0.86rem;
+  color: var(--text);
+}
+
+.holiday-alert-box {
+  background: #fffbeb;
+  border: 1px solid #fbbf24;
+  border-left: 5px solid #d97706;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  font-size: 0.86rem;
+  color: #78350f;
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+.p2-photo-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.gems-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.gem-card {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.95rem 1rem;
+  background: #ffffff;
+}
+
+.gem-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--route-soft, rgba(15, 118, 110, 0.12));
+  color: var(--route-color, #0f766e);
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.gem-card h5 {
+  margin: 0 0 0.25rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.gem-card p {
+  font-size: 0.83rem;
+  color: var(--text-muted);
+  line-height: 1.48;
+}
+
+@media (max-width: 1120px) {
+  .calendar-strip,
+  .schedule-days-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1080px) {
+  #phase2Map {
+    min-height: 460px;
+  }
+}
+
+@media (max-width: 680px) {
+  .calendar-strip,
+  .schedule-days-grid,
+  .gems-grid,
+  .p2-banner-stats {
+    grid-template-columns: 1fr;
+  }
+}
