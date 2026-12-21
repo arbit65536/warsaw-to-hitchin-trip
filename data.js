@@ -1,11 +1,11 @@
-/* Warsaw -> Hitchin (UK) December 22–24, 2026 Public Transport Dataset (Updated Mon Dec 21 Evening for Tue Dec 22 Morning Departures) */
+/* Warsaw -> Hitchin (UK) December 22–24, 2026 Public Transport Dataset (LIVE CHROME VERIFIED Mon Dec 21, 19:47 CET) */
 const TRIP_DATA = {
   "meta": {
     "origin": "Warsaw, Poland",
     "destination": "Hitchin, Hertfordshire (UK)",
     "targetArrival": "2026-12-24",
     "createdOn": "2026-12-21",
-    "updatedLabel": "Mon Dec 21, 2026 (19:30 CET) — Tue Dec 22 Morning Schedule"
+    "updatedLabel": "Live Chrome Check: Mon Dec 21, 2026 (19:47 CET) — Exact Dec 22–24 Availability & Fares"
   },
   "exchangeRates": {
     "EUR": {
@@ -23,16 +23,16 @@ const TRIP_DATA = {
   },
   "bookingTiers": {
     "lateSaver": {
-      "label": "Remaining Promo / Saver (-12%)",
+      "label": "Bus / 2nd-Class Swap (-12%)",
       "multiplier": 0.88
     },
     "lastMinute": {
-      "label": "Tomorrow Dec 22 Peak (Base)",
+      "label": "Live Verified Dec 21 Evening Fares (Base)",
       "multiplier": 1
     },
     "walkUpFlex": {
-      "label": "Walk-Up Flexpreis / Peak (+20%)",
-      "multiplier": 1.2
+      "label": "Flexi / Walk-Up Buffer (+18%)",
+      "multiplier": 1.18
     }
   },
   "excludedCities": [
@@ -409,7 +409,7 @@ const TRIP_DATA = {
         "tomorrow-best"
       ],
       "name": "\"Dutchflyer\" Rail & Sail North Sea Sleeper",
-      "badge": "Top Tomorrow AM Pick • Wed 09:55",
+      "badge": "LIVE VERIFIED • Stena £156.90 (1st Cl Rail)",
       "color": "#1D4ED8",
       "colorSoft": "rgba(29, 78, 216, 0.12)",
       "modesSummary": "PKP/DB Trains • RET Metro B • Stena Ferry • Greater Anglia → Great Northern",
@@ -418,7 +418,7 @@ const TRIP_DATA = {
       "nightsCount": 1,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "04:58 CET (EC 248)",
+      "departureTimeLabel": "04:58 CET (EC 248 — 1st Cl Only!)",
       "overnightSummary": "Stena Line Private Cabin + Delft Dinner",
       "ferryOperator": "Hook of Holland → Harwich (Stena Line Overnight)",
       "ferrySummary": "8h 30m North Sea sleeper ferry",
@@ -429,25 +429,25 @@ const TRIP_DATA = {
       "arrivalStation": "Hitchin Station (via Cambridge)",
       "arrivalTimeLabel": "~09:55 GMT",
       "arrivalDayOffset": 1,
-      "stenaBaseRailSail": 105,
-      "stenaCabinCost": 90,
+      "stenaBaseRailSail": 95,
+      "stenaCabinCost": 92,
       "baseCosts": {
-        "continental": 180,
-        "seaFerry": 195,
+        "continental": 258,
+        "seaFerry": 187,
         "ukLocal": 22,
         "hotels": 0,
         "food": 60
       },
       "costRange": [
-        390,
-        540
+        495,
+        585
       ],
       "ratings": {
         "scenic": 4,
         "comfort": 5,
         "budget": 4
       },
-      "summary": "Top pick for leaving tomorrow morning (Tue Dec 22) and reaching Hitchin by Wed Dec 23 at ~09:55 GMT while skipping London completely! Catch EC 248 (04:58 CET) or EC 246 (06:58 CET) from Warszawa Centralna via Berlin to Rotterdam, dine in Delft, sleep in a Stena Line North Sea cabin (22:00 sailing), and ride Greater Anglia + Great Northern via Cambridge straight into Hitchin.",
+      "summary": "Live-verified for tomorrow morning! Stena Line's Tue Dec 22 22:00 overnight superferry (Stena Britannica) is AVAILABLE at £156.90 (~€187) INCLUDING a private 2-bed cabin + UK rail to Cambridge. Note: all Tue morning Warsaw–Berlin EuroCity trains (04:58/06:58) have SOLD OUT in 2nd class, so morning rail is 1st class only (€257.99 on 04:58 EC 248, €247.99 on 06:58 EC 246). Arrives Hitchin Wed Dec 23 ~09:55 GMT skipping London!",
       "pros": [
         "Bypasses London completely — Harwich → Cambridge is included in Dutchflyer + just ~€12 to Hitchin",
         "Arrives Hitchin Station at ~09:55 GMT on Dec 22 with the entire day ahead",
@@ -753,28 +753,28 @@ const TRIP_DATA = {
         {
           "dayTitle": "Day 1 (Tue Dec 22): Warsaw AM Train → Delft Dinner → Stena Sleeper",
           "offsetDays": 0,
-          "transitMeta": "04:58 EC 248 (~13h 50m rail) + RET Metro B",
+          "transitMeta": "04:58 EC 248 (1st Cl €257.99 live) + RET Metro B",
           "operators": "PKP EC 248 → DB ICE/IC → NS Sprinter / RET Metro B",
           "timeline": [
             {
               "time": "04:58 CET",
-              "text": "Depart Warszawa Centralna on EuroCity EC 248 to Berlin Hbf (arr 10:07). Prefer a later start? EC 246 leaves 06:58 (arr Rotterdam 20:48 — skip Delft dinner and take Metro B straight to port)."
+              "text": "Board EC 248 at Warszawa Centralna (LIVE: 2nd class SOLD OUT — 1st class €257.99 to Rotterdam; or 06:58 EC 246 1st class €247.99, arr Rotterdam 20:48 skipping Delft dinner)."
             },
             {
-              "time": "10:30 CET",
-              "text": "Platform change at Berlin Hbf (no stay) onto westbound DB ICE/IC toward Utrecht & Rotterdam (~€180 next-day fare)."
+              "time": "10:07 → 18:48 CET",
+              "text": "2 smooth transfers via Berlin Hbf (ICE 144 + ICD 1860) into Rotterdam Centraal in 1st class."
             },
             {
-              "time": "18:48 CET",
-              "text": "Arrive Rotterdam Centraal; hop 13 min to Delft for a quick candlelit dinner (or eat near Rotterdam Centraal)."
+              "time": "19:05 CET",
+              "text": "Quick 13-min NS hop to Delft for canal-side winter dinner (or dine near Rotterdam Centraal)."
             },
             {
               "time": "20:30 CET",
-              "text": "RET Metro Line B straight to Hoek van Holland Haven; check in for Stena Line with Passport, UK Visa & EU TRC."
+              "text": "RET Metro Line B (bought separately, contactless tap) straight to Hoek van Holland Haven."
             },
             {
               "time": "22:00 CET",
-              "text": "Sail across the North Sea in your private en-suite cabin (~€195 peak Dutchflyer + cabin). Cabins sold out tonight? Use Option 12 (sleep in Delft + Wed 14:15 daytime ferry)!"
+              "text": "Sail on Stena Britannica — LIVE VERIFIED AVAILABLE at £156.90 (~€187) Rail & Sail (1× Standard 2-bed cabin + UK rail to Cambridge INCLUDED!)."
             }
           ],
           "highlight": "Check Stena Line cabin availability FIRST tonight before buying your DB train ticket!"
@@ -804,55 +804,56 @@ const TRIP_DATA = {
       "arrivalHour24": 9.9,
       "dec22Status": {
         "level": "best",
-        "badge": "Available Tue AM • Arrives Wed Dec 23",
-        "note": "Take EC 248 (04:58) for Delft dinner or EC 246 (06:58) straight to Rotterdam/Metro B. Book Stena cabin tonight — if Tue cabins are sold out, switch to Option 12 (Delft hotel + Wed 14:15 daytime ferry, no cabin needed!)."
+        "badge": "LIVE: Stena £156.90 OPEN • Morning Rail 1st Cl Only (€258)",
+        "note": "Verified live 19:47 CET: Stena Tue 22:00 + 2-bed cabin + UK rail is OPEN (£156.90 / ~€187)! Warning: EC 248 (04:58) & EC 246 (06:58) are 2nd-class SOLD OUT (1st class only: €257.99 / €247.99). Want €200+ cheaper? See Option 12!"
       }
     },
     {
       "id": "bruges-foot-ferry",
       "number": 2,
       "tags": [
-        "rail",
+        "coach",
+        "budget",
         "tomorrow-best"
       ],
       "name": "Bruges Winter Glow & White Cliffs Ferry",
-      "badge": "Adapted to Tue AM Train • Wed Arrival",
+      "badge": "LIVE VERIFIED • £108 AM Bus + £30 Ferry!",
       "color": "#B45309",
       "colorSoft": "rgba(180, 83, 9, 0.12)",
-      "modesSummary": "PKP EC 248 • DB ICE • NMBS IC • P&O Foot Ferry • HS1 + Thameslink",
-      "transfersSummary": "All-Rail Tue AM → Bruges Hotel → Calais Ferry → Hitchin Wed",
-      "daysCount": 2,
-      "nightsCount": 1,
+      "modesSummary": "FlixBus 05:10 (1-Chg) • Bruges Hotel • SNCB/TER • P&O 09:50 (£30) • HS1 + Thameslink",
+      "transfersSummary": "Live Tue 05:10 Bus → Bruges Hotel Wed → Thu 09:50 Ferry → Hitchin 13:20",
+      "daysCount": 3,
+      "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
-      "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "04:58 CET (EC 248)",
-      "overnightSummary": "Bruges Boutique Hotel (Tue Night Dec 22)",
+      "departureStation": "Warszawa Zachodnia (or Main Stn 04:50)",
+      "departureTimeLabel": "05:10 CET (FlixBus £108)",
+      "overnightSummary": "Coach Night + Bruges Hotel (Wed Dec 23)",
       "ferryOperator": "Calais → Dover (P&O Ferries Foot Passenger)",
       "ferrySummary": "1h 30m White Cliffs crossing",
-      "transitHours": 18.2,
+      "transitHours": 32.2,
       "ferryHours": 3.5,
-      "restHours": 14.5,
-      "totalDoorToDoorHours": 36.2,
+      "restHours": 21.5,
+      "totalDoorToDoorHours": 57.2,
       "arrivalStation": "Hitchin Station (via St Pancras)",
-      "arrivalTimeLabel": "~16:10 GMT",
-      "arrivalDayOffset": 1,
+      "arrivalTimeLabel": "~13:20 GMT",
+      "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 205,
-        "seaFerry": 42,
-        "ukLocal": 52,
+        "continental": 154,
+        "seaFerry": 36,
+        "ukLocal": 47,
         "hotels": 130,
         "food": 65
       },
       "costRange": [
-        420,
-        585
+        395,
+        485
       ],
       "ratings": {
         "scenic": 5,
         "comfort": 4,
-        "budget": 3
+        "budget": 5
       },
-      "summary": "Adapted for your Tuesday morning departure! Instead of an evening coach, board the 04:58 EC 248 train from Warszawa Centralna via Berlin, Cologne & Brussels to reach medieval Bruges by ~19:00 Tue evening for Winter Glow lights & hotel rest, then cross on Wed Dec 23 via P&O Calais–Dover into Hitchin by ~16:10 GMT.",
+      "summary": "Best-value scenic hotel + ferry option verified live tonight! Because Tue morning Warsaw–Berlin trains are 1st-class-only (~€275+) and 09:35 FlixBuses are sold out, catch the LIVE AVAILABLE 05:10 FlixBus from Warszawa Zachodnia (£107.98 / ~€129, 1 transfer) arriving Bruges Wed 09:15 AM. Enjoy all day & night at Bruges's Winter Glow, then catch Thu Dec 24's LIVE 09:50 P&O ferry (£30 / ~€36) arriving Hitchin ~13:20 GMT!",
       "pros": [
         "Unbeatable scenic-to-cost ratio (~€300 total including a real hotel night in Bruges!)",
         "18+ hours in Bruges for Winter Glow light installations, canals, and Belgian chocolates",
@@ -864,14 +865,14 @@ const TRIP_DATA = {
       ],
       "stops": [
         {
-          "name": "Warszawa Centralna",
+          "name": "Warszawa Zachodnia",
           "country": "Poland",
           "coords": [
-            52.2288,
-            21.0033
+            52.2196,
+            20.9628
           ],
-          "role": "Train Departure",
-          "note": "04:58 CET EuroCity EC 248 toward Berlin Hbf (replaces old evening bus)."
+          "role": "Coach Departure",
+          "note": "LIVE 05:10 CET FlixBus (£107.98, 1 transfer) — or 04:50 Main Station (£108.98) / 11:35 West Station (£109.98). (09:35 buses SOLD OUT!)"
         },
         {
           "name": "Bruges (Overnight)",
@@ -881,7 +882,7 @@ const TRIP_DATA = {
             3.2247
           ],
           "role": "Scenic Hotel Stop",
-          "note": "Arrive ~19:00 CET Tue Dec 22; check into hotel and stroll Winter Glow illuminated canals & Grote Markt."
+          "note": "Arrive 09:15 CET Wed Dec 23! Full day & illuminated Winter Glow evening + hotel night."
         },
         {
           "name": "Calais-Ville & Port",
@@ -891,7 +892,7 @@ const TRIP_DATA = {
             1.8693
           ],
           "role": "Foot-Passenger Ferry",
-          "note": "FREE Balad'in shuttle (Mon–Sat) from Calais-Ville to P&O Terminal. Check-in closes 90 min prior!"
+          "note": "LIVE Thu Dec 24 P&O 09:50 sailing (£30, P&O Pioneer) — strict 90m check-in closes 08:20 CET!"
         },
         {
           "name": "Dover Eastern Docks",
@@ -921,35 +922,11 @@ const TRIP_DATA = {
             -0.2646
           ],
           "role": "Final Destination",
-          "note": "33-minute direct Thameslink train from St Pancras arrives ~16:10 GMT."
+          "note": "Arrive Hitchin Station ~13:20 GMT Thu Dec 24 — 6.5+ hours before UK Christmas Eve rail stop!"
         }
       ],
       "railSegments": [
         [
-          [
-            52.2288,
-            21.0033
-          ],
-          [
-            52.408,
-            16.912
-          ],
-          [
-            52.5251,
-            13.3694
-          ],
-          [
-            52.3767,
-            9.741
-          ],
-          [
-            50.943,
-            6.958
-          ],
-          [
-            50.835,
-            4.336
-          ],
           [
             51.2093,
             3.2247
@@ -1002,7 +979,42 @@ const TRIP_DATA = {
           ]
         ]
       ],
-      "coachSegments": [],
+      "coachSegments": [
+        [
+          [
+            52.2196,
+            20.9628
+          ],
+          [
+            52.39,
+            16.91
+          ],
+          [
+            52.33,
+            13.38
+          ],
+          [
+            52.37,
+            9.73
+          ],
+          [
+            51.51,
+            7.46
+          ],
+          [
+            51.22,
+            4.4
+          ],
+          [
+            51.05,
+            3.72
+          ],
+          [
+            51.2093,
+            3.2247
+          ]
+        ]
+      ],
       "seaSegments": [
         [
           [
@@ -1023,33 +1035,37 @@ const TRIP_DATA = {
         {
           "from": "Warsaw",
           "to": "Bruges",
-          "mode": "rail",
-          "modeLabel": "PKP EC 248 + DB ICE + NMBS IC",
-          "duration": "14h 02m",
+          "mode": "coach",
+          "modeLabel": "FlixBus 05:10 (1-Chg, £108)",
+          "duration": "28h 05m",
           "coords": [
             [
-              52.2288,
-              21.0033
+              52.2196,
+              20.9628
             ],
             [
-              52.408,
-              16.912
+              52.39,
+              16.91
             ],
             [
-              52.5251,
-              13.3694
+              52.33,
+              13.38
             ],
             [
-              52.3767,
-              9.741
+              52.37,
+              9.73
             ],
             [
-              50.943,
-              6.958
+              51.51,
+              7.46
             ],
             [
-              50.835,
-              4.336
+              51.22,
+              4.4
+            ],
+            [
+              51.05,
+              3.72
             ],
             [
               51.2093,
@@ -1178,57 +1194,70 @@ const TRIP_DATA = {
       ],
       "itinerary": [
         {
-          "dayTitle": "Day 1 (Tue Dec 22): Warsaw 04:58 Train → Bruges Winter Glow",
+          "dayTitle": "Day 1 (Tue Dec 22): Live 05:10 Morning FlixBus from Warsaw",
           "offsetDays": 0,
-          "transitMeta": "14h 02m All-Rail (~€180 next-day) + Bruges Hotel (€130)",
-          "operators": "PKP EC 248 → DB ICE (Cologne/Brussels) → NMBS IC",
+          "transitMeta": "28h 05m FlixBus (1 transfer — LIVE £107.98 / ~€129)",
+          "operators": "FlixBus (05:10 West Stn / 04:50 Main Stn / 11:35 West Stn)",
           "timeline": [
             {
-              "time": "04:58 CET",
-              "text": "Depart Warszawa Centralna on EC 248 to Berlin Hbf (10:07 CET)."
+              "time": "05:10 CET",
+              "text": "Depart Warszawa Zachodnia on FlixBus (LIVE £107.98, 1 transfer — note 09:35/09:40 buses are SOLD OUT! Prefer a later start? 11:35 West Stn arrives Bruges 13:25 Wed for £109.98!)."
             },
             {
-              "time": "10:32 → 17:35 CET",
-              "text": "DB ICE via Cologne (15:05) into Brussels-Midi (17:35), then direct NMBS IC to Bruges (19:00 CET)."
-            },
-            {
-              "time": "19:30–22:30 CET",
-              "text": "Check into Bruges hotel (~€130 peak) and enjoy Winter Glow illuminated canals, Minnewater Lake & Grote Markt!"
+              "time": "Overnight",
+              "text": "Cross Germany & Belgium overnight into Flanders. (1st-class train alt: Tue 04:58 EC 248 ~€275 arrives Bruges Tue 19:00!)"
             }
           ],
-          "highlight": "Budget Bus Swap: Take Tue 08:45 FlixBus (~€130) arriving Bruges Wed morning → sleep Wed night → catch Thu Dec 24 EARLY 10:35 P&O ferry!"
+          "highlight": "Saves ~€145 vs 1st-class morning train while still giving you a real boutique hotel night in Bruges!"
         },
         {
-          "dayTitle": "Day 2 (Wed Dec 23): Bruges → Calais Ferry → St Pancras → Hitchin",
+          "dayTitle": "Day 2 (Wed Dec 23): Full Day & Winter Glow Evening in Bruges",
           "offsetDays": 1,
-          "transitMeta": "2h 15m Rail + 1h 30m Ferry + 1h 55m UK Rail",
-          "operators": "SNCB/TER → Balad'in → P&O → Bus 66 → HS1 → Thameslink",
+          "transitMeta": "Arrive 09:15 CET + Bruges Hotel (€130)",
+          "operators": "Bruges Guesthouse / Boutique Hotel",
           "timeline": [
             {
-              "time": "08:30 CET",
-              "text": "Morning train Bruges → Kortrijk/Lille → Calais-Ville (~€25), arriving ~10:45 CET."
+              "time": "09:15 CET",
+              "text": "Arrive Bruges Station; drop luggage at hotel & grab Belgian waffles and coffee."
             },
             {
-              "time": "10:55 CET",
-              "text": "FREE Balad'in shuttle to P&O Terminal (check-in strictly closes 90 min before 12:35 or 15:50 foot-passenger sailing!)."
-            },
-            {
-              "time": "12:35 CET → 13:05 GMT",
-              "text": "Cross the Channel on P&O (~€42 peak foot fare; or 15:50 sailing arriving 16:20 GMT if 12:35 isn't open)."
-            },
-            {
-              "time": "13:45 → 16:10 GMT",
-              "text": "Bus 66 to Dover Priory → Southeastern HS1 to St Pancras → walk downstairs for direct 33m Thameslink to Hitchin (~16:10 GMT, or ~19:25 on 15:50 boat)."
+              "time": "10:00–21:00 CET",
+              "text": "Full unhurried day strolling canals, Belfry, Minnewater Lake & Winter Glow Christmas lights!"
             }
           ],
-          "highlight": "Arriving Wed Dec 23 avoids all Christmas Eve (Dec 24) rail & ferry cutoffs!"
+          "highlight": "Want to skip the hotel & reach Hitchin Wed night? Catch Wed 15:00 or 19:00 P&O (£30) instead!"
+        },
+        {
+          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): 09:50 P&O Pioneer → Hitchin 13:20",
+          "offsetDays": 2,
+          "transitMeta": "2h 00m Rail + 1h 45m Ferry + 1h 55m UK Rail",
+          "operators": "SNCB/TER → Taxi/Balad'in → P&O 09:50 (£30) → HS1 → Thameslink",
+          "timeline": [
+            {
+              "time": "06:10 CET",
+              "text": "Early Christmas Eve train Bruges → Kortrijk/Lille → Calais-Ville (~€25), arriving ~08:05 CET."
+            },
+            {
+              "time": "08:10 CET",
+              "text": "Take 8-min taxi (€14) straight to P&O Terminal BEFORE the strict 08:20 CET check-in cutoff for 09:50 sailing!"
+            },
+            {
+              "time": "09:50 CET → 10:35 GMT",
+              "text": "Sail Calais → Dover on P&O Pioneer (LIVE VERIFIED £30 / ~€36!). (Last Dec 24 boat is 15:00 → 15:45 GMT.)"
+            },
+            {
+              "time": "11:15 → 13:20 GMT",
+              "text": "Bus 66 → Dover Priory → HS1 St Pancras (12:26) → direct 33-min Thameslink arriving Hitchin ~13:20 GMT (6.5+ hours before Xmas Eve rail stop!)."
+            }
+          ],
+          "highlight": "LIVE TIMING ALERT: P&O's morning boat departs at 09:50 (check-in closes 08:20) — NOT 10:35!"
         }
       ],
-      "arrivalHour24": 16.2,
+      "arrivalHour24": 13.3,
       "dec22Status": {
-        "level": "adapted",
-        "badge": "Adapted for Tue AM (Old 18:30 Bus Replaced)",
-        "note": "Old 18:30 evening FlixBus doesn't leave Tue morning — upgraded to Tue 04:58 EC 248 + ICE reaching Bruges ~19:00 Tue night, then Wed Dec 23 P&O ferry! (Budget alternative: Tue 08:45 FlixBus → Wed AM Bruges → Thu 10:35 early P&O ferry.)"
+        "level": "best",
+        "badge": "LIVE: 05:10 Bus £107.98 & P&O 09:50 £30 BOTH OPEN!",
+        "note": "Verified live 19:47 CET: 09:35/09:40 buses are SOLD OUT, but Tue 05:10 West Stn (or 04:50 Main Stn) → Bruges Wed 09:15 is OPEN at £107.98 (~€129)! Sleep Wed night in Bruges & take LIVE Thu Dec 24 09:50 P&O (£30 / ~€36) → Hitchin ~13:20 GMT!"
       }
     },
     {
@@ -1238,7 +1267,7 @@ const TRIP_DATA = {
         "rail"
       ],
       "name": "All-Rail Harz Mountains, Ghent & Channel Ferry",
-      "badge": "Zero Buses • 100% Rail & Sea",
+      "badge": "1st-Class Tue Rail • LIVE 09:50 P&O (£30)",
       "color": "#0F766E",
       "colorSoft": "rgba(15, 118, 110, 0.12)",
       "modesSummary": "PKP EC • DB ICE • NMBS IC • P&O Foot Ferry • Southeastern HS1",
@@ -1247,7 +1276,7 @@ const TRIP_DATA = {
       "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "06:58 CET (EC 246)",
+      "departureTimeLabel": "06:58 CET (EC 246 — 1st Cl Only!)",
       "overnightSummary": "Goslar (DE) & Ghent (BE) Hotels",
       "ferryOperator": "Calais → Dover (P&O Ferries Foot Passenger)",
       "ferrySummary": "1h 30m White Cliffs crossing",
@@ -1256,18 +1285,18 @@ const TRIP_DATA = {
       "restHours": 31.7,
       "totalDoorToDoorHours": 56.2,
       "arrivalStation": "Hitchin Station (via St Pancras)",
-      "arrivalTimeLabel": "~14:10 GMT",
+      "arrivalTimeLabel": "~13:20 GMT",
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 245,
-        "seaFerry": 42,
-        "ukLocal": 52,
+        "continental": 310,
+        "seaFerry": 36,
+        "ukLocal": 47,
         "hotels": 235,
         "food": 95
       },
       "costRange": [
-        580,
-        770
+        650,
+        810
       ],
       "ratings": {
         "scenic": 5,
@@ -1685,36 +1714,36 @@ const TRIP_DATA = {
           "highlight": "Ghent offers all of Bruges's Flemish canal magic with a lively university-town winter vibe."
         },
         {
-          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): Early Ghent → 10:35 Ferry → Hitchin",
+          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): 06:00 Ghent → 09:50 P&O (£30) → Hitchin 13:20",
           "offsetDays": 2,
-          "transitMeta": "2h 15m Rail + 1h 30m Ferry + 1h 55m UK Rail (Early Xmas Eve!)",
-          "operators": "SNCB/TER → Balad'in/Taxi → P&O 10:35 → Bus 66 → HS1 → Thameslink",
+          "transitMeta": "2h 05m Rail + 1h 45m P&O (£30) + 1h 55m UK Rail",
+          "operators": "SNCB/TER → 8m Taxi → P&O Pioneer 09:50 → HS1 → Thameslink",
           "timeline": [
             {
-              "time": "06:40 CET",
-              "text": "Early Christmas Eve train Ghent → Lille → Calais-Ville (~€26), arriving ~08:50 CET."
+              "time": "06:00 CET",
+              "text": "Early Christmas Eve train Ghent → Lille → Calais-Ville (~€26), arriving ~08:05 CET."
             },
             {
-              "time": "08:55 CET",
-              "text": "Take 8-min taxi (€14) or Balad'in straight to Calais Port for P&O's 10:35 AM sailing (strict 90-min check-in cutoff ~09:05!)."
+              "time": "08:10 CET",
+              "text": "Take 8-min taxi (€14) straight to P&O Terminal BEFORE the strict 08:20 check-in cutoff!"
             },
             {
-              "time": "10:35 CET → 11:05 GMT",
-              "text": "Cross the English Channel on P&O (~€42 peak foot fare) in bright Christmas Eve daylight."
+              "time": "09:50 CET → 10:35 GMT",
+              "text": "Sail Calais → Dover on P&O Pioneer (LIVE VERIFIED £30 / ~€36!)."
             },
             {
-              "time": "12:15 → 14:10 GMT",
-              "text": "Bus 66 to Dover Priory → Southeastern HS1 to St Pancras (13:21) → direct 33m Thameslink arriving Hitchin ~14:10 GMT (6 hours before UK rail shutdown!)."
+              "time": "11:15 → 13:20 GMT",
+              "text": "Bus 66 → Dover Priory → HS1 St Pancras → 33-min Thameslink arriving Hitchin ~13:20 GMT (6.5h before UK rail stop!)."
             }
           ],
-          "highlight": "IMPORTANT: Do NOT wait for an afternoon ferry on Dec 24 — Port of Dover closes gates early and Hitchin trains wind down from 17:00–20:00!"
+          "highlight": "Live check confirmed P&O's ONLY two Christmas Eve boats are 09:50 (£30) and 15:00 (£30) — aim for 09:50!"
         }
       ],
-      "arrivalHour24": 14.2,
+      "arrivalHour24": 13.3,
       "dec22Status": {
-        "level": "available",
-        "badge": "Xmas Eve Safe • Early 10:35 Ferry",
-        "note": "Depart Tue 06:58 (EC 246). On Thu Dec 24 (Christmas Eve), take the 06:40 Ghent train to catch P&O's 10:35 AM foot ferry so you reach Hitchin ~14:10 GMT (6h before UK trains stop!)."
+        "level": "caution",
+        "badge": "LIVE: Tue AM Trains 1st Class Only • P&O 09:50 OPEN (£30)",
+        "note": "Verified live: Tue 06:58 EC 246 is 2nd-class SOLD OUT (1st class only via Berlin, raising rail to ~€310). P&O Thu Dec 24 09:50 → 10:35 GMT is OPEN (£30 / ~€36) — check-in closes strictly 08:20 CET!"
       }
     },
     {
@@ -1725,36 +1754,36 @@ const TRIP_DATA = {
         "budget",
         "tomorrow-best"
       ],
-      "name": "Direct Coach-on-Ferry Express",
-      "badge": "Lowest Total Budget (€240 Peak)",
+      "name": "Budget Coach-on-Ferry Express (Live FlixBus)",
+      "badge": "Lowest Budget • LIVE £158.47 (04:50)",
       "color": "#9F1239",
       "colorSoft": "rgba(159, 18, 57, 0.12)",
-      "modesSummary": "Direct Sindbad / FlixBus Coach (Ferry) • Tube • Thameslink",
-      "transfersSummary": "Coach door-to-Victoria → Tube → St Pancras → Hitchin",
+      "modesSummary": "FlixBus 04:50 (2-Chg, £158.47) or 23:55 (1-Chg, £151.98) • Tube • Thameslink",
+      "transfersSummary": "NO direct buses Dec 22 — 04:50 (2-chg) arrives Wed; 23:55 (1-chg) arrives Thu AM",
       "daysCount": 2,
       "nightsCount": 1,
       "recommendedDepDate": "2026-12-22",
-      "departureStation": "Warszawa Zachodnia",
-      "departureTimeLabel": "08:30 CET (1-Chg) / 15:45 Direct",
+      "departureStation": "Warsaw Main Station 06 (or West Stn 23:55)",
+      "departureTimeLabel": "04:50 CET (£158.47) / 23:55 (£152)",
       "overnightSummary": "Overnight Reclining Coach (No Hotel)",
       "ferryOperator": "Calais → Dover (Coach Boards P&O / DFDS Ferry)",
       "ferrySummary": "1h 30m Channel crossing included",
-      "transitHours": 27.7,
+      "transitHours": 36.2,
       "ferryHours": 3.5,
       "restHours": 0,
-      "totalDoorToDoorHours": 31.2,
+      "totalDoorToDoorHours": 39.7,
       "arrivalStation": "Hitchin Station (via Victoria)",
-      "arrivalTimeLabel": "~14:40 GMT",
+      "arrivalTimeLabel": "~19:15 GMT",
       "arrivalDayOffset": 1,
       "baseCosts": {
-        "continental": 175,
+        "continental": 189,
         "seaFerry": 0,
-        "ukLocal": 30,
+        "ukLocal": 28,
         "hotels": 0,
-        "food": 35
+        "food": 38
       },
       "costRange": [
-        205,
+        240,
         295
       ],
       "ratings": {
@@ -1762,7 +1791,7 @@ const TRIP_DATA = {
         "comfort": 2,
         "budget": 5
       },
-      "summary": "Lowest-cost way to leave tomorrow (Tue Dec 22) and arrive Wed Dec 23 without booking any hotel! Note: direct zero-change Sindbad/FlixBus coaches leave Warszawa Zachodnia at ~15:45–16:00 CET, whereas leaving Tue morning (~08:30 CET) uses a 1-change FlixBus arriving Hitchin Wed afternoon (~14:40 GMT).",
+      "summary": "Live-verified lowest-budget option! Note that FlixBus has NO direct Warsaw–London coaches tomorrow (Tue Dec 22) and all 09:35 slots are SOLD OUT. The only morning option arriving Wed Dec 23 is 04:50 from Warsaw Main Station 06 (£158.47 / ~€189, 38h 15m, 2 transfers → Victoria 18:05 Wed → Hitchin ~19:15 GMT). Better sleep? Take Option 12 (08:50 Rotterdam bus £99.47 + Stena Wed 14:15 £79.90 = ~€213 transit + real ferry experience!).",
       "pros": [
         "Cheapest door-to-door option (~€150 total, no hotels and ferry is included in ticket)",
         "Zero missed-connection risk and zero luggage hauling between stations",
@@ -2047,96 +2076,93 @@ const TRIP_DATA = {
       ],
       "itinerary": [
         {
-          "dayTitle": "Day 1 (Tue Dec 22): Morning Coach from Warszawa Zachodnia",
+          "dayTitle": "Day 1 (Tue Dec 22): Live 04:50 FlixBus (or 23:55 Faster 1-Transfer)",
           "offsetDays": 0,
-          "transitMeta": "~27h 40m Coach + Calais Ferry (~€175 next-day peak)",
-          "operators": "FlixBus (08:30 1-transfer) or Sindbad/FlixBus (15:45 Direct)",
+          "transitMeta": "38h 15m (2 transfers — LIVE £158.47 / ~€189)",
+          "operators": "FlixBus (04:50 Main Stn 06; or 23:55 West Stn £151.98)",
           "timeline": [
             {
-              "time": "08:30 CET",
-              "text": "Depart Warszawa Zachodnia on morning FlixBus (1 transfer in Berlin/Antwerp). Prefer zero transfers? Wait for Sindbad/FlixBus direct at ~15:45–16:00 CET!"
+              "time": "04:50 CET",
+              "text": "Depart Warsaw Main Railway Station 06 (LIVE AVAILABLE £158.47 / ~€189, 2 transfers). Note: 09:35 buses are FULLY BOOKED!"
             },
             {
-              "time": "Overnight",
-              "text": "Cross Germany & Benelux overnight toward Calais Ferry Port (pack neck pillow, snacks & power bank)."
+              "time": "Alternative 23:55",
+              "text": "Wait for Tue 23:55 West Station (32h 05m, only 1 transfer, £151.98 / ~€181) arriving Victoria Thu Dec 24 07:00 GMT → Hitchin ~08:15 AM!"
             }
           ],
-          "highlight": "Staying 1 night in Delft (Option 12) or Bruges (Option 2) is far more restful, but coach-on-ferry keeps peak budget under ~€250."
+          "highlight": "Honest Tip: For just ~€45 more than this 38h 2-transfer bus, Option 12 (Tue 08:50 Rotterdam bus £99.47 + Stena Wed 14:15 £79.90) is faster AND gives you Delft + a 6.5h North Sea superferry!"
         },
         {
-          "dayTitle": "Day 2 (Wed Dec 23): Calais–Dover Ferry → Victoria → Hitchin",
+          "dayTitle": "Day 2 (Wed Dec 23): Calais–Dover Ferry → Victoria 18:05 → Hitchin 19:15",
           "offsetDays": 1,
-          "transitMeta": "1h 30m Ferry + Coach to Victoria + 55m Tube/Thameslink",
-          "operators": "Coach-on-P&O/DFDS → Victoria Line → Thameslink / Great Northern",
+          "transitMeta": "Coach-on-Ferry + 1h 10m Victoria → Hitchin",
+          "operators": "FlixBus → Victoria Line Tube → Direct Thameslink / Great Northern",
           "timeline": [
             {
-              "time": "09:30 CET → 10:00 GMT",
-              "text": "Coach boards the Calais–Dover ferry; step upstairs to stretch your legs and eat breakfast on deck."
+              "time": "18:05 GMT",
+              "text": "Arrive London Victoria Coach Station on Wed Dec 23 (normal full UK rail evening)."
             },
             {
-              "time": "13:30 GMT",
-              "text": "Arrive London Victoria Coach Station (afternoon direct coach arrives ~19:30 GMT)."
-            },
-            {
-              "time": "13:50 → 14:40 GMT",
-              "text": "Victoria Line Tube to King's Cross St Pancras → direct 33-min Thameslink/Great Northern into Hitchin Station!"
+              "time": "18:25 → 19:15 GMT",
+              "text": "Victoria Line Tube to King's Cross St Pancras → direct 33-min train into Hitchin Station!"
             }
           ],
-          "highlight": "Normal full UK train schedule all day Wed Dec 23 — zero Christmas Eve pressure."
+          "highlight": "Arrives Wed Dec 23 evening with normal UK train frequency every 15–20 minutes."
         }
       ],
-      "arrivalHour24": 14.7,
+      "arrivalHour24": 19.25,
       "dec22Status": {
         "level": "adapted",
-        "badge": "Lowest Budget • Morning 1-Transfer / PM Direct",
-        "note": "Direct Sindbad/FlixBus coaches to London depart in the afternoon (15:45–16:00 CET, arriving Hitchin Wed ~20:45). Morning 04:50/08:30 FlixBus runs with 1 transfer (~30h, arriving Wed ~14:40 GMT)."
+        "badge": "LIVE: 09:35 SOLD OUT & No Direct Buses — 04:50 (£158.47) OPEN!",
+        "note": "Verified live on FlixBus: ALL 09:35 departures are FULLY BOOKED and there are NO direct coaches tomorrow. ONLY morning option reaching Hitchin Wed Dec 23 is 04:50 Warsaw Main Stn 06 (£158.47 / ~€189, 2 transfers, arr Victoria 18:05 Wed). Faster/cheaper: Tue 23:55 West Stn (£151.98, 1 transfer, arr Victoria 07:00 Thu Dec 24)!"
       }
     },
     {
       "id": "lille-christmas-ferry",
       "number": 5,
       "tags": [
-        "rail",
+        "coach",
+        "budget",
         "tomorrow-best"
       ],
       "name": "Vieux-Lille Christmas Market & Channel Ferry",
-      "badge": "Adapted to Tue AM Train + Eurostar Backup",
+      "badge": "LIVE VERIFIED • 11:35 Bus £113 + £30 Ferry",
       "color": "#7C3AED",
       "colorSoft": "rgba(124, 58, 237, 0.12)",
-      "modesSummary": "PKP EC 248 • DB ICE • TGV/IC • TER • P&O Ferry • HS1 + Thameslink",
-      "transfersSummary": "All-Rail Tue AM → Lille Hotel → 1h15m TER → Ferry → Hitchin Wed",
-      "daysCount": 2,
-      "nightsCount": 1,
+      "modesSummary": "FlixBus 11:35 (1-Chg, £113) • Lille Hotel • 1h15m TER • P&O 09:50 (£30) • HS1 + TL",
+      "transfersSummary": "Live Tue 11:35 Bus → Vieux-Lille Hotel Wed → Thu 09:50 Ferry → Hitchin 13:20",
+      "daysCount": 3,
+      "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
-      "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "04:58 CET (EC 248)",
-      "overnightSummary": "Vieux-Lille Hotel (Tue Night Dec 22)",
+      "departureStation": "Warszawa Zachodnia",
+      "departureTimeLabel": "11:35 CET (FlixBus £113)",
+      "overnightSummary": "Coach Night + Vieux-Lille Hotel (Wed Dec 23)",
       "ferryOperator": "Calais → Dover (P&O Ferry; or 1h 22m Eurostar backup)",
       "ferrySummary": "1h 30m Ferry (or 1h 22m Eurostar)",
-      "transitHours": 17.5,
+      "transitHours": 29.5,
       "ferryHours": 3.5,
-      "restHours": 13.2,
-      "totalDoorToDoorHours": 34.2,
+      "restHours": 17.7,
+      "totalDoorToDoorHours": 50.7,
       "arrivalStation": "Hitchin Station (via St Pancras)",
-      "arrivalTimeLabel": "~14:10 GMT",
-      "arrivalDayOffset": 1,
+      "arrivalTimeLabel": "~13:20 GMT",
+      "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 210,
-        "seaFerry": 42,
-        "ukLocal": 52,
+        "continental": 155,
+        "seaFerry": 36,
+        "ukLocal": 47,
         "hotels": 120,
         "food": 65
       },
       "costRange": [
-        415,
-        590
+        385,
+        480
       ],
       "ratings": {
         "scenic": 5,
         "comfort": 4,
-        "budget": 3
+        "budget": 5
       },
-      "summary": "Adapted for a Tuesday Dec 22 morning start! Take the 04:58 EC 248 train from Warszawa Centralna via Berlin, Cologne & Brussels straight into Lille by ~18:45 Tue evening for Vieux-Lille's Marché de Noël, sleep overnight, then hop the easy 1h 15m direct TER to Calais for Wed Dec 23's 10:35 (or 15:50) P&O ferry into Hitchin!",
+      "summary": "Ultra-smooth late-morning departure verified live tonight! Sleep in tomorrow, board the 11:35 FlixBus from Warszawa Zachodnia (£112.98 / ~€135, 1 transfer) arriving Lille Wed 13:45 PM, enjoy Place Rihour's glowing Marché de Noël & hotel night in Vieux-Lille, then hop Thu Dec 24's easy 1h 15m direct TER to Calais for the LIVE 09:50 P&O ferry (£30 / ~€36) → Hitchin ~13:20 GMT!",
       "pros": [
         "100% EU TRC friendly (France is Schengen) and usually €10–€25/night cheaper hotels than Bruges",
         "Marché de Noël de Lille (Place Rihour) & Grand Place Ferris wheel are open Nov 18 – Dec 30",
@@ -2149,14 +2175,14 @@ const TRIP_DATA = {
       ],
       "stops": [
         {
-          "name": "Warszawa Centralna",
+          "name": "Warszawa Zachodnia",
           "country": "Poland",
           "coords": [
-            52.2288,
-            21.0033
+            52.2196,
+            20.9628
           ],
-          "role": "Train Departure",
-          "note": "04:58 CET EuroCity EC 248 toward Berlin Hbf (replaces old evening bus)."
+          "role": "Coach Departure",
+          "note": "LIVE 11:35 CET FlixBus (£112.98, 1 transfer, 26h 10m) — or 20:20 DIRECT 0-transfer (£98.99, 1 seat left!)."
         },
         {
           "name": "Lille (Overnight)",
@@ -2166,7 +2192,7 @@ const TRIP_DATA = {
             3.0706
           ],
           "role": "Scenic Hotel Stop",
-          "note": "Arrive ~18:45 CET Tue Dec 22; walk to Place Rihour Christmas Market & Vieux-Lille hotel."
+          "note": "Arrive 13:45 CET Wed Dec 23! Full afternoon & evening in Vieux-Lille + Marché de Noël."
         },
         {
           "name": "Calais-Ville & Port",
@@ -2209,33 +2235,40 @@ const TRIP_DATA = {
           "note": "33-min direct Thameslink train arrives ~16:10 GMT."
         }
       ],
-      "coachSegments": [],
-      "railSegments": [
+      "coachSegments": [
         [
           [
-            52.2288,
-            21.0033
+            52.2196,
+            20.9628
           ],
           [
-            52.408,
-            16.912
+            52.39,
+            16.91
           ],
           [
-            52.5251,
-            13.3694
+            52.33,
+            13.38
           ],
           [
-            52.3767,
-            9.741
+            52.37,
+            9.73
           ],
           [
-            50.943,
-            6.958
+            51.51,
+            7.46
           ],
           [
-            50.835,
-            4.336
+            50.85,
+            4.35
           ],
+          [
+            50.6366,
+            3.0706
+          ]
+        ]
+      ],
+      "railSegments": [
+        [
           [
             50.6366,
             3.0706
@@ -2304,33 +2337,33 @@ const TRIP_DATA = {
         {
           "from": "Warsaw",
           "to": "Lille",
-          "mode": "rail",
-          "modeLabel": "PKP EC 248 + DB ICE + TGV/IC",
-          "duration": "13h 47m",
+          "mode": "coach",
+          "modeLabel": "FlixBus 11:35 (1-Chg, £113)",
+          "duration": "26h 10m",
           "coords": [
             [
-              52.2288,
-              21.0033
+              52.2196,
+              20.9628
             ],
             [
-              52.408,
-              16.912
+              52.39,
+              16.91
             ],
             [
-              52.5251,
-              13.3694
+              52.33,
+              13.38
             ],
             [
-              52.3767,
-              9.741
+              52.37,
+              9.73
             ],
             [
-              50.943,
-              6.958
+              51.51,
+              7.46
             ],
             [
-              50.835,
-              4.336
+              50.85,
+              4.35
             ],
             [
               50.6366,
@@ -2428,9 +2461,9 @@ const TRIP_DATA = {
       ],
       "bookingLinks": [
         {
-          "label": "DB International (Warsaw → Lille Rail)",
-          "note": "EC 248 + ICE via Berlin & Brussels",
-          "url": "https://int.bahn.de/en"
+          "label": "FlixBus (11:35 Warsaw → Lille £112.98)",
+          "note": "Live verified 1-transfer (or 20:20 Direct £98.99)",
+          "url": "https://www.flixbus.co.uk/"
         },
         {
           "label": "SNCF Connect (Lille Flandres → Calais-Ville)",
@@ -2438,13 +2471,13 @@ const TRIP_DATA = {
           "url": "https://www.sncf-connect.com/en-en"
         },
         {
-          "label": "P&O Ferries (Calais → Dover Foot Passenger)",
-          "note": "Online-only booking, 90m cutoff",
+          "label": "P&O Ferries (Thu 09:50 Calais → Dover £30)",
+          "note": "LIVE OPEN — check-in strictly 08:20!",
           "url": "https://www.poferries.com/en/routes/dover-to-calais"
         },
         {
           "label": "Eurostar (Lille Europe → St Pancras Backup)",
-          "note": "1h 22m direct if P&O is sold out",
+          "note": "1h 22m direct if weather disrupts ferries",
           "url": "https://www.eurostar.com"
         },
         {
@@ -2455,57 +2488,70 @@ const TRIP_DATA = {
       ],
       "itinerary": [
         {
-          "dayTitle": "Day 1 (Tue Dec 22): Warsaw 04:58 Train → Vieux-Lille Market",
+          "dayTitle": "Day 1 (Tue Dec 22): Live 11:35 Morning FlixBus from Warsaw",
           "offsetDays": 0,
-          "transitMeta": "13h 47m All-Rail (~€188 next-day) + Lille Hotel (€120)",
-          "operators": "PKP EC 248 → DB ICE → Brussels-Midi → TGV/IC Lille",
+          "transitMeta": "26h 10m FlixBus (1 transfer — LIVE £112.98 / ~€135)",
+          "operators": "FlixBus (11:35 West Stn; or 20:20 Direct £98.99!)",
           "timeline": [
             {
-              "time": "04:58 CET",
-              "text": "Depart Warszawa Centralna on EC 248 to Berlin Hbf (10:07 CET)."
+              "time": "11:35 CET",
+              "text": "Relaxed late-morning departure from Warszawa Zachodnia (LIVE £112.98 / ~€135, 1 transfer). Want zero transfers? 20:20 West Stn goes DIRECT to Lille for £98.99 (1 seat left!)."
             },
             {
-              "time": "10:32 → 18:45 CET",
-              "text": "ICE to Cologne & Brussels-Midi (17:35), then 35-min hop to Lille Europe / Flandres (~18:45 CET)."
-            },
-            {
-              "time": "19:15–22:00 CET",
-              "text": "Check into Vieux-Lille hotel (~€120) and stroll Place Rihour's glowing Marché de Noël & Grand Place Ferris wheel!"
+              "time": "Overnight",
+              "text": "Travel overnight across Germany & Belgium straight into Lille. (1st-class train alt: Tue 04:58 EC 248 ~€275 arrives Lille Tue 18:45!)"
             }
           ],
-          "highlight": "Lille gives you the easiest built-in safety net: if P&O Calais foot-passenger sells out, Eurostar leaves directly from Lille Europe to St Pancras (1h 22m)!"
+          "highlight": "No brutal 4:50 AM wake-up — 11:35 AM departure gets you to Lille right for hotel check-in on Wed afternoon!"
         },
         {
-          "dayTitle": "Day 2 (Wed Dec 23): Direct TER → Calais Ferry → Hitchin",
+          "dayTitle": "Day 2 (Wed Dec 23): Vieux-Lille & Place Rihour Christmas Market",
           "offsetDays": 1,
-          "transitMeta": "1h 15m TER + 1h 30m Ferry + 1h 55m UK Rail",
-          "operators": "SNCF TER → Balad'in → P&O 10:35 (or 15:50) → HS1 → Thameslink",
+          "transitMeta": "Arrive 13:45 CET + Vieux-Lille Hotel (€120)",
+          "operators": "Vieux-Lille Boutique Hotel",
           "timeline": [
             {
-              "time": "07:45 CET",
-              "text": "Direct 1h 15m SNCF TER from Lille Flandres to Calais-Ville (arr 09:00; or take 12:45 TER for the 15:50 boat!)."
+              "time": "13:45 CET",
+              "text": "Arrive Lille; check into Vieux-Lille hotel (~€120) and stroll Flemish-Baroque cobbled streets."
             },
             {
-              "time": "09:05 CET",
-              "text": "Balad'in shuttle / 8m taxi to P&O check-in (strict 90-min cutoff before 10:35 sailing!)."
-            },
-            {
-              "time": "10:35 CET → 11:05 GMT",
-              "text": "Sail Calais → Dover on P&O (~€42 peak foot fare)."
-            },
-            {
-              "time": "12:15 → 14:10 GMT",
-              "text": "Bus 66 → Dover Priory → HS1 to St Pancras (13:21) → walk downstairs to 33-min Thameslink arriving Hitchin ~14:10 GMT Wed Dec 23!"
+              "time": "16:00–21:30 CET",
+              "text": "Enjoy Place Rihour's glowing Marché de Noël, Grand Place Ferris wheel & hot mulled wine."
             }
           ],
-          "highlight": "Prefer a slower morning in Vieux-Lille? Take the 12:45 TER + 15:50 P&O ferry and still reach Hitchin ~19:25 GMT on Wed Dec 23!"
+          "highlight": "Want to cross into the UK on Wed evening instead? See Option 11 (Wed 19:00 P&O £30 → Canterbury UK Hotel)!"
+        },
+        {
+          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): 06:45 TER → 09:50 P&O (£30) → Hitchin 13:20",
+          "offsetDays": 2,
+          "transitMeta": "1h 15m Direct TER + 1h 45m P&O (£30) + 1h 55m UK Rail",
+          "operators": "SNCF TER → 8m Taxi → P&O Pioneer 09:50 → HS1 → Thameslink",
+          "timeline": [
+            {
+              "time": "06:45 CET",
+              "text": "Direct 1h 15m SNCF TER from Lille Flandres to Calais-Ville (arr 08:00 CET, ~€20)."
+            },
+            {
+              "time": "08:05 CET",
+              "text": "8-min taxi (€14) straight to P&O Terminal BEFORE the strict 08:20 CET check-in cutoff!"
+            },
+            {
+              "time": "09:50 CET → 10:35 GMT",
+              "text": "Sail Calais → Dover on P&O Pioneer (LIVE VERIFIED £30 / ~€36!)."
+            },
+            {
+              "time": "11:15 → 13:20 GMT",
+              "text": "Bus 66 → Dover Priory → HS1 St Pancras (12:26) → direct 33-min Thameslink arriving Hitchin ~13:20 GMT (6.5+ hours before Xmas Eve rail stop!)."
+            }
+          ],
+          "highlight": "Lille also offers direct 1h 22m Eurostar backup from Lille Europe if Channel weather turns rough."
         }
       ],
-      "arrivalHour24": 14.2,
+      "arrivalHour24": 13.3,
       "dec22Status": {
-        "level": "adapted",
-        "badge": "Adapted for Tue AM • Arrives Wed Dec 23",
-        "note": "Upgraded from old 17:30 evening coach to Tue 04:58 EC 248 + ICE reaching Lille ~18:45 Tue night! Sleep in Vieux-Lille, then Wed Dec 23 1h15m direct TER to Calais (or 1h22m Eurostar backup if P&O is full)."
+        "level": "best",
+        "badge": "LIVE: 11:35 Bus £112.98 & Thu 09:50 P&O £30 OPEN!",
+        "note": "Verified live 19:47 CET: Relaxed Tue 11:35 AM West Stn FlixBus (1 transfer, 26h 10m) arrives Lille Wed 13:45 (£112.98 / ~€135)! Enjoy Vieux-Lille's Christmas Market Wed night, then Thu 06:45 direct TER → LIVE 09:50 P&O (£30) → Hitchin ~13:20 GMT! (Or 20:20 DIRECT bus £98.99 — 1 seat left!)"
       }
     },
     {
@@ -2516,7 +2562,7 @@ const TRIP_DATA = {
         "sleeper"
       ],
       "name": "Bremen, Utrecht Canals & North Sea Sleeper",
-      "badge": "Safest 2-Night Pick • Arrives Xmas Eve 09:55",
+      "badge": "LIVE: Stena Wed £146.90 • Arr Xmas Eve 09:55",
       "color": "#0284C7",
       "colorSoft": "rgba(2, 132, 199, 0.12)",
       "modesSummary": "PKP/DB Trains • NS • RET Metro B • Stena Cabin • Greater Anglia → Great Northern",
@@ -2525,7 +2571,7 @@ const TRIP_DATA = {
       "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "06:58 CET (EC 246)",
+      "departureTimeLabel": "06:58 CET (1st Cl) / 12:58 (2nd Cl)",
       "overnightSummary": "Bremen Hotel (DE) + Stena Line Cabin",
       "ferryOperator": "Hook of Holland → Harwich (Stena Line Overnight)",
       "ferrySummary": "8h 30m North Sea sleeper ferry",
@@ -2536,18 +2582,18 @@ const TRIP_DATA = {
       "arrivalStation": "Hitchin Station (via Cambridge)",
       "arrivalTimeLabel": "~09:55 GMT",
       "arrivalDayOffset": 2,
-      "stenaBaseRailSail": 105,
-      "stenaCabinCost": 90,
+      "stenaBaseRailSail": 95,
+      "stenaCabinCost": 80,
       "baseCosts": {
-        "continental": 185,
-        "seaFerry": 195,
-        "ukLocal": 28,
+        "continental": 255,
+        "seaFerry": 175,
+        "ukLocal": 24,
         "hotels": 115,
         "food": 85
       },
       "costRange": [
-        520,
-        710
+        565,
+        725
       ],
       "ratings": {
         "scenic": 5,
@@ -2906,8 +2952,8 @@ const TRIP_DATA = {
       "arrivalHour24": 9.9,
       "dec22Status": {
         "level": "best",
-        "badge": "Xmas Eve Safe • Arrives 09:55 AM GMT!",
-        "note": "Relaxed Tue 06:58 (or 08:58) start! Stena's Wed Dec 23 22:00 overnight boat runs normally and lands at Harwich 06:30 GMT Thu Dec 24 → Hitchin ~09:55 AM (10+ hours before UK Christmas Eve rail shutdown!)."
+        "badge": "LIVE: Stena Wed 22:00 OPEN £146.90 (Cabin + UK Rail Incl.!)",
+        "note": "Verified live 19:47 CET: Stena's Wed Dec 23 22:00 overnight crossing (Stena Britannica) is OPEN at £146.90 (~€175) INCLUDING 2-bed cabin + Harwich→Cambridge train → Hitchin 09:55 AM Christmas Eve! Note: Tue 06:58/08:58 Warsaw–Berlin trains are 1st-class-only (~€248); 12:58 EC 44 has 2nd class (€170.99)."
       }
     },
     {
@@ -2917,7 +2963,7 @@ const TRIP_DATA = {
         "rail"
       ],
       "name": "Münster Arcades, Antwerp & Channel Ferry",
-      "badge": "Architectural Gems (100% Rail)",
+      "badge": "1st-Cl Tue Rail • LIVE 09:50 P&O (£30)",
       "color": "#0D9488",
       "colorSoft": "rgba(13, 148, 136, 0.12)",
       "modesSummary": "PKP/DB Trains • NS/NMBS • TER • P&O Foot Ferry • HS1",
@@ -2926,7 +2972,7 @@ const TRIP_DATA = {
       "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "06:58 CET (EC 246)",
+      "departureTimeLabel": "06:58 CET (EC 246 — 1st Cl Only!)",
       "overnightSummary": "Münster (DE) & Antwerp (BE) Hotels",
       "ferryOperator": "Calais → Dover (P&O Ferries Foot Passenger)",
       "ferrySummary": "1h 30m White Cliffs crossing",
@@ -2935,18 +2981,18 @@ const TRIP_DATA = {
       "restHours": 35,
       "totalDoorToDoorHours": 57.75,
       "arrivalStation": "Hitchin Station (via St Pancras)",
-      "arrivalTimeLabel": "~14:10 GMT",
+      "arrivalTimeLabel": "~13:20 GMT",
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 225,
-        "seaFerry": 42,
-        "ukLocal": 52,
+        "continental": 295,
+        "seaFerry": 36,
+        "ukLocal": 47,
         "hotels": 235,
         "food": 95
       },
       "costRange": [
-        560,
-        750
+        635,
+        795
       ],
       "ratings": {
         "scenic": 5,
@@ -3333,36 +3379,36 @@ const TRIP_DATA = {
           "highlight": "Compact Baroque streets, Belgian fries, and dramatic diamond-district lights."
         },
         {
-          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): Early Antwerp → 10:35 Ferry → Hitchin",
+          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): 05:55 Antwerp → 09:50 P&O (£30) → Hitchin 13:20",
           "offsetDays": 2,
-          "transitMeta": "2h 25m Rail + 1h 30m Ferry + 1h 55m UK Rail (Early Xmas Eve!)",
-          "operators": "NMBS/TER → Balad'in/Taxi → P&O 10:35 → HS1 → Thameslink",
+          "transitMeta": "2h 10m Rail + 1h 45m P&O (£30) + 1h 55m UK Rail",
+          "operators": "NMBS/TER → 8m Taxi → P&O Pioneer 09:50 → HS1 → Thameslink",
           "timeline": [
             {
-              "time": "06:35 CET",
-              "text": "Early Christmas Eve departure from Antwerp Centraal → Lille → Calais-Ville (~08:55 CET)."
+              "time": "05:55 CET",
+              "text": "Early Christmas Eve train Antwerp Centraal → Lille → Calais-Ville (~08:05 CET)."
             },
             {
-              "time": "09:00 CET",
-              "text": "8-min taxi (€14) to Calais Port for P&O's 10:35 AM sailing (strict 90-min cutoff!)."
+              "time": "08:10 CET",
+              "text": "8-min taxi (€14) to P&O Terminal BEFORE the strict 08:20 check-in cutoff!"
             },
             {
-              "time": "10:35 CET → 11:05 GMT",
-              "text": "Sail Calais → Dover (~€42 peak foot fare)."
+              "time": "09:50 CET → 10:35 GMT",
+              "text": "Sail Calais → Dover on P&O Pioneer (LIVE VERIFIED £30 / ~€36!)."
             },
             {
-              "time": "12:15 → 14:10 GMT",
-              "text": "Bus 66 → Dover Priory → HS1 to St Pancras (13:21) → 33-min Thameslink into Hitchin ~14:10 GMT!"
+              "time": "11:15 → 13:20 GMT",
+              "text": "Bus 66 → Dover Priory → HS1 St Pancras → 33-min Thameslink arriving Hitchin ~13:20 GMT!"
             }
           ],
-          "highlight": "Reaching Hitchin by 14:10 GMT on Christmas Eve gives you a huge 6-hour safety buffer before evening rail closures."
+          "highlight": "Reaches Hitchin 6.5+ hours before Christmas Eve UK rail closures."
         }
       ],
-      "arrivalHour24": 14.2,
+      "arrivalHour24": 13.3,
       "dec22Status": {
-        "level": "available",
-        "badge": "Xmas Eve Safe • Early 10:35 Ferry",
-        "note": "Tue 06:58 EC 246 to Münster → Wed Antwerp. On Thu Dec 24, take the 06:35 train out of Antwerp via Lille to catch P&O's 10:35 AM foot ferry → Hitchin ~14:10 GMT (6h before UK trains stop)."
+        "level": "caution",
+        "badge": "LIVE: Tue AM Trains 1st Class Only • P&O 09:50 OPEN (£30)",
+        "note": "Tue 06:58 EC 246 is 2nd-class SOLD OUT (1st class only via Berlin). Thu Dec 24 P&O 09:50 → 10:35 GMT is OPEN (£30 / ~€36) — leave Antwerp ~05:55 to beat the strict 08:20 check-in cutoff → Hitchin ~13:20 GMT!"
       }
     },
     {
@@ -3372,7 +3418,7 @@ const TRIP_DATA = {
         "rail"
       ],
       "name": "Aachen Cathedral, Maastricht & Channel Ferry",
-      "badge": "⚠ Tight Xmas Eve UK Train Cutoff",
+      "badge": "⚠ Tight Xmas Eve • LIVE 15:00 P&O (£30)",
       "color": "#EA580C",
       "colorSoft": "rgba(234, 88, 12, 0.12)",
       "modesSummary": "PKP/DB ICE • Arriva RE18 • NMBS/TER • P&O Ferry • HS1",
@@ -3381,7 +3427,7 @@ const TRIP_DATA = {
       "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "06:58 CET (EC 246)",
+      "departureTimeLabel": "06:58 CET (EC 246 — 1st Cl Only!)",
       "overnightSummary": "Aachen (DE) & Maastricht (NL) Hotels",
       "ferryOperator": "Calais → Dover (P&O Ferries Foot Passenger)",
       "ferrySummary": "1h 30m White Cliffs crossing",
@@ -3390,18 +3436,18 @@ const TRIP_DATA = {
       "restHours": 37,
       "totalDoorToDoorHours": 58.75,
       "arrivalStation": "Hitchin Station (via St Pancras)",
-      "arrivalTimeLabel": "~19:15 GMT",
+      "arrivalTimeLabel": "~18:40 GMT",
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 215,
-        "seaFerry": 42,
-        "ukLocal": 52,
+        "continental": 285,
+        "seaFerry": 36,
+        "ukLocal": 47,
         "hotels": 235,
         "food": 95
       },
       "costRange": [
-        550,
-        740
+        625,
+        785
       ],
       "ratings": {
         "scenic": 5,
@@ -3780,36 +3826,36 @@ const TRIP_DATA = {
           "highlight": "Practically a rest day with two distinct countries inside one afternoon."
         },
         {
-          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): Maastricht → 15:50 Ferry → Tight Hitchin",
+          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): Maastricht → 15:00 P&O (£30) → Tight Hitchin",
           "offsetDays": 2,
-          "transitMeta": "⚠ 4h 15m Rail + 1h 30m Ferry + 1h 55m UK Rail (Tight Cutoff!)",
-          "operators": "NMBS/TER → P&O 15:50 → HS1 → Thameslink",
+          "transitMeta": "⚠ 4h 15m Rail + 1h 45m P&O (£30) + 1h 55m UK Rail",
+          "operators": "NMBS/TER → P&O 15:00 (Last Dec 24 Boat!) → HS1 → Thameslink",
           "timeline": [
             {
-              "time": "09:15 CET",
-              "text": "Depart Maastricht → Liège → Brussels → Lille → Calais-Ville (~13:30 CET)."
+              "time": "08:45 CET",
+              "text": "Depart Maastricht → Liège → Brussels → Lille → Calais-Ville (~13:05 CET)."
             },
             {
-              "time": "13:45 CET",
-              "text": "Check in at Calais Port for P&O's 15:50 foot-passenger sailing (90-min cutoff = 14:20)."
+              "time": "13:15 CET",
+              "text": "8-min taxi to Calais Port BEFORE strict 13:30 check-in cutoff for P&O's 15:00 FINAL Christmas Eve sailing!"
             },
             {
-              "time": "15:50 CET → 16:20 GMT",
-              "text": "Sail Calais → Dover (~€42 peak). WARNING: Zero room for ferry delays on Christmas Eve!"
+              "time": "15:00 CET → 15:45 GMT",
+              "text": "Sail on Spirit of France (LIVE VERIFIED £30 / ~€36!). Zero room for delays!"
             },
             {
-              "time": "17:15 → 19:15 GMT",
-              "text": "HS1 to St Pancras (18:21) → Thameslink to Hitchin (~19:15 GMT — last Hitchin trains stop ~20:00!)."
+              "time": "16:45 → 18:40 GMT",
+              "text": "HS1 to St Pancras (17:51) → Thameslink to Hitchin (~18:40 GMT — ~80m before ~20:00 last Hitchin trains!)."
             }
           ],
-          "highlight": "RECOMMENDED SAFER FIX: Explore Maastricht on Wed Dec 23 afternoon, then take an 18:15 train to Rotterdam/Hook of Holland for Stena's Wed 22:00 sleeper → Hitchin 09:55 AM Dec 24!"
+          "highlight": "RECOMMENDED SAFER SWAP: Explore Maastricht Wed Dec 23 afternoon, then hop a 18:15 train to Rotterdam/Hook of Holland for LIVE Stena Wed 22:00 (£146.90) → Hitchin 09:55 AM Dec 24!"
         }
       ],
-      "arrivalHour24": 19.25,
+      "arrivalHour24": 18.7,
       "dec22Status": {
         "level": "caution",
-        "badge": "⚠ Tight Xmas Eve — Prefer Stena Swap!",
-        "note": "Maastricht→Calais takes ~4h 15m, missing Thu Dec 24's 10:35 boat and landing Hitchin ~19:15 GMT (just ~45m before ~20:00 Christmas Eve last trains!). Safer fix: skip Night 2 in Maastricht and catch Wed Dec 23 22:00 Stena Line from Hook of Holland!"
+        "badge": "⚠ Tight Xmas Eve (15:00 P&O) + 1st Cl Tue Train Only",
+        "note": "LIVE: Thu Dec 24's last P&O boat is 15:00 → 15:45 GMT (£30, check-in 13:30), landing Hitchin ~18:40 GMT (tight vs ~20:00 rail stop!). Safer & cheaper swap: catch Wed Dec 23 22:00 Stena (£146.90) from Hook of Holland!"
       }
     },
     {
@@ -3819,7 +3865,7 @@ const TRIP_DATA = {
         "rail"
       ],
       "name": "Erfurt Medieval Bridge, Arras & Channel Ferry",
-      "badge": "Southern Corridor • Skips Berlin",
+      "badge": "Skips Berlin Sell-Out • LIVE 09:50 P&O (£30)",
       "color": "#DB2777",
       "colorSoft": "rgba(219, 39, 119, 0.12)",
       "modesSummary": "PKP IC (Wrocław) • DB ICE • TGV/TER • P&O Ferry • HS1",
@@ -3837,18 +3883,18 @@ const TRIP_DATA = {
       "restHours": 34,
       "totalDoorToDoorHours": 57.75,
       "arrivalStation": "Hitchin Station (via St Pancras)",
-      "arrivalTimeLabel": "~14:10 GMT",
+      "arrivalTimeLabel": "~13:20 GMT",
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 245,
-        "seaFerry": 42,
-        "ukLocal": 52,
+        "continental": 225,
+        "seaFerry": 36,
+        "ukLocal": 47,
         "hotels": 215,
         "food": 95
       },
       "costRange": [
-        560,
-        755
+        545,
+        705
       ],
       "ratings": {
         "scenic": 5,
@@ -4240,36 +4286,36 @@ const TRIP_DATA = {
           "highlight": "Feels like a quieter, French-Flemish miniature Bruges."
         },
         {
-          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): Easy 07:30 Arras TER → 10:35 Ferry → Hitchin",
+          "dayTitle": "Day 3 (Thu Dec 24 Xmas Eve): 06:45 Arras TER → 09:50 P&O (£30) → Hitchin 13:20",
           "offsetDays": 2,
-          "transitMeta": "1h 15m Direct TER + 1h 30m Ferry + 1h 55m UK Rail",
-          "operators": "SNCF TER → Balad'in → P&O 10:35 → HS1 → Thameslink",
+          "transitMeta": "1h 15m Direct TER + 1h 45m P&O (£30) + 1h 55m UK Rail",
+          "operators": "SNCF TER → 8m Taxi → P&O Pioneer 09:50 → HS1 → Thameslink",
           "timeline": [
             {
-              "time": "07:30 CET",
-              "text": "Relaxed direct SNCF TER from Arras straight into Calais-Ville (arr 08:45 CET)."
+              "time": "06:45 CET",
+              "text": "Direct 1h 15m SNCF TER from Arras straight to Calais-Ville (arr 08:00 CET)."
             },
             {
-              "time": "08:50 CET",
-              "text": "Balad'in shuttle / 8-min taxi to Calais Port before 09:05 strict P&O 10:35 check-in cutoff."
+              "time": "08:05 CET",
+              "text": "8-min taxi (€14) to Calais Port BEFORE strict 08:20 check-in cutoff!"
             },
             {
-              "time": "10:35 CET → 11:05 GMT",
-              "text": "Sail Calais → Dover (~€42 peak foot fare)."
+              "time": "09:50 CET → 10:35 GMT",
+              "text": "Sail Calais → Dover on P&O Pioneer (LIVE VERIFIED £30 / ~€36!)."
             },
             {
-              "time": "12:15 → 14:10 GMT",
-              "text": "Bus 66 → Dover Priory → HS1 St Pancras (13:21) → 33m Thameslink arriving Hitchin ~14:10 GMT!"
+              "time": "11:15 → 13:20 GMT",
+              "text": "Bus 66 → Dover Priory → HS1 St Pancras (12:26) → direct 33-min Thameslink arriving Hitchin ~13:20 GMT!"
             }
           ],
-          "highlight": "Arras is one of the smartest Xmas Eve staging towns because you're only 75 minutes direct from Calais!"
+          "highlight": "Arras is just 75 min direct from Calais — super reliable for Christmas Eve's 09:50 boat!"
         }
       ],
-      "arrivalHour24": 14.2,
+      "arrivalHour24": 13.3,
       "dec22Status": {
         "level": "available",
-        "badge": "Xmas Eve Safe • Arras Is 1h 15m to Calais",
-        "note": "Catch the final evening of Erfurt's Christmas Market on Tue Dec 22, sleep in Arras Wed Dec 23, and take an effortless 07:30 direct TER to Calais for Thu Dec 24's 10:35 AM P&O ferry → Hitchin ~14:10 GMT!"
+        "badge": "Smart Rail Pick • Bypasses Sold-Out Berlin EC!",
+        "note": "Routing south via Wrocław/Dresden skips the sold-out Warsaw–Berlin 2nd-class EC crunch! Sleep Erfurt (Tue) & Arras (Wed), then easy 06:45 direct TER → LIVE Thu Dec 24 09:50 P&O (£30 / ~€36) → Hitchin ~13:20 GMT!"
       }
     },
     {
@@ -4280,7 +4326,7 @@ const TRIP_DATA = {
         "budget"
       ],
       "name": "Normandy Rouen Stroll & Dieppe Harbour → DFDS Ferry",
-      "badge": "⚠ Fixed for Xmas Eve 07:00 DFDS Ferry",
+      "badge": "LIVE VERIFIED • DFDS 07:00 £31 (Sleep Dieppe!)",
       "color": "#4F46E5",
       "colorSoft": "rgba(79, 70, 229, 0.12)",
       "modesSummary": "Overnight FlixBus • TER • DFDS 4h Ferry • Southern • Thameslink",
@@ -4301,15 +4347,15 @@ const TRIP_DATA = {
       "arrivalTimeLabel": "~13:15 GMT",
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 185,
-        "seaFerry": 55,
+        "continental": 165,
+        "seaFerry": 37,
         "ukLocal": 48,
         "hotels": 115,
         "food": 68
       },
       "costRange": [
-        400,
-        555
+        390,
+        495
       ],
       "ratings": {
         "scenic": 5,
@@ -4710,8 +4756,8 @@ const TRIP_DATA = {
       "arrivalHour24": 13.25,
       "dec22Status": {
         "level": "adapted",
-        "badge": "⚠ Xmas Eve Fix: Sleep in Dieppe, Not Rouen!",
-        "note": "CRITICAL TIMETABLE FIX: On Thu Dec 24, DFDS Dieppe→Newhaven sails early (~07:00 CET) BEFORE Rouen's first 06:46 TER train! Stroll Rouen Wed afternoon, take evening TER to Dieppe harbour hotel, and walk straight onto the 07:00 ferry → Hitchin ~13:15 GMT."
+        "badge": "LIVE: DFDS Thu Dec 24 07:00 ONLY (£31 / ~€37) — Sleep Dieppe!",
+        "note": "Verified live on dfds.com: Thu Dec 24 has ONLY ONE sailing at 07:00 → 10:00 GMT (£31 / ~€37) — BEFORE Rouen's first 06:46 TER! Stroll Rouen Wed afternoon, take evening TER to Dieppe hotel, and walk straight onto the 07:00 ferry → Hitchin ~13:15 GMT! (Wed Dec 23 also has 06:00 £31 & 18:00 £39.)"
       }
     },
     {
@@ -4719,10 +4765,11 @@ const TRIP_DATA = {
       "number": 11,
       "tags": [
         "coach",
-        "budget"
+        "budget",
+        "tomorrow-best"
       ],
       "name": "UK-Side Overnight in Medieval Canterbury",
-      "badge": "Zero Xmas Eve Ferry Risk • UK Sleep!",
+      "badge": "LIVE VERIFIED • 11:35 Bus £113 + Wed 19:00 £30",
       "color": "#059669",
       "colorSoft": "rgba(5, 150, 105, 0.12)",
       "modesSummary": "Overnight FlixBus • TER • P&O Evening Ferry • HS1 Train",
@@ -4731,7 +4778,7 @@ const TRIP_DATA = {
       "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Zachodnia",
-      "departureTimeLabel": "08:45 CET (Morning Bus)",
+      "departureTimeLabel": "11:35 CET (FlixBus £113)",
       "overnightSummary": "Coach Night + Canterbury Hotel (UK)",
       "ferryOperator": "Calais → Dover (P&O Evening Foot Ferry)",
       "ferrySummary": "1h 30m evening ferry (sleep in UK!)",
@@ -4743,15 +4790,15 @@ const TRIP_DATA = {
       "arrivalTimeLabel": "~10:15 GMT",
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 145,
-        "seaFerry": 42,
-        "ukLocal": 53,
+        "continental": 155,
+        "seaFerry": 36,
+        "ukLocal": 50,
         "hotels": 120,
         "food": 65
       },
       "costRange": [
-        365,
-        500
+        385,
+        480
       ],
       "ratings": {
         "scenic": 5,
@@ -4777,7 +4824,7 @@ const TRIP_DATA = {
             20.9628
           ],
           "role": "Coach Departure",
-          "note": "08:45 CET Tue Dec 22 morning FlixBus from Warszawa Zachodnia toward Lille/Brussels."
+          "note": "LIVE 11:35 CET Tue Dec 22 FlixBus from Warszawa Zachodnia (£112.98, 1 transfer) arriving Lille Wed 13:45!"
         },
         {
           "name": "Calais-Ville & Port",
@@ -5083,8 +5130,8 @@ const TRIP_DATA = {
           "operators": "FlixBus (Warszawa Zachodnia → Lille Europe)",
           "timeline": [
             {
-              "time": "08:45 CET",
-              "text": "Depart Warszawa Zachodnia on morning FlixBus toward northern France/Belgium."
+              "time": "11:35 CET",
+              "text": "Relaxed late-morning departure from Warszawa Zachodnia on FlixBus (LIVE £112.98 / ~€135, 1 transfer) arriving Lille Wed 13:45!"
             },
             {
               "time": "Overnight",
@@ -5100,8 +5147,8 @@ const TRIP_DATA = {
           "operators": "SNCF TER → Balad'in → P&O 19:00 → Bus 66 → Southeastern",
           "timeline": [
             {
-              "time": "09:30–15:30 CET",
-              "text": "Arrive Lille; relax, grab French lunch & stroll Vieux-Lille."
+              "time": "13:45–15:30 CET",
+              "text": "Arrive Lille 13:45 CET; grab lunch near Gare Lille-Flandres before boarding the direct Calais train."
             },
             {
               "time": "15:45 → 17:00 CET",
@@ -5109,7 +5156,7 @@ const TRIP_DATA = {
             },
             {
               "time": "19:00 CET → 19:30 GMT",
-              "text": "Evening P&O foot-passenger ferry (~€42 peak) across the Channel; clear UK border in Dover."
+              "text": "LIVE VERIFIED Wed 19:00 → 19:35 GMT P&O Liberte (£30 / ~€36) across the Channel; clear UK Border Force in Dover."
             },
             {
               "time": "20:15 → 21:00 GMT",
@@ -5143,62 +5190,63 @@ const TRIP_DATA = {
       "arrivalHour24": 10.25,
       "dec22Status": {
         "level": "best",
-        "badge": "Zero Xmas Eve Ferry Risk • UK Overnight",
-        "note": "Cross the Channel on Wed Dec 23 evening (19:00 P&O), sleep in medieval Canterbury ALREADY INSIDE THE UK, and glide into Hitchin at 10:15 AM on Christmas Eve — immune to Dec 24 ferry cutoffs!"
+        "badge": "LIVE: 11:35 Lille Bus £112.98 + Wed 19:00 P&O £30 OPEN!",
+        "note": "Verified live 19:47 CET: Relaxed Tue 11:35 West Stn FlixBus (£112.98 / ~€135) arrives Lille Wed 13:45 → 15:45 TER to Calais → LIVE Wed 19:00 P&O Liberte (£30 / ~€36) → sleep in Canterbury ALREADY INSIDE THE UK → Hitchin Thu 10:15 AM!"
       }
     },
     {
       "id": "delft-daytime-stena",
       "number": 12,
       "tags": [
-        "rail",
+        "coach",
         "sleeper",
+        "budget",
         "tomorrow-best"
       ],
-      "name": "Delft Canal Hotel + Stena DAYTIME Ferry (No Cabin Needed!)",
-      "badge": "NEW Backup • Zero Cabin Sold-Out Risk",
+      "name": "Delft Stroll + Stena Wed 14:15 DAYTIME Ferry (Live £99 Bus + £80 Ferry!)",
+      "badge": "LIVE TOP VALUE • £99 Bus + £79.90 Ferry!",
       "color": "#0284C7",
       "colorSoft": "rgba(2, 132, 199, 0.12)",
-      "modesSummary": "PKP EC 246/48 • DB ICE • Delft Hotel • Stena 14:15 Day Ferry • Cambridge → Hitchin",
-      "transfersSummary": "Relaxed Tue AM Train → Delft Hotel → Daylight Sea Ferry → Hitchin Wed",
+      "modesSummary": "FlixBus 08:50 (£99) or 13:50 (£103, 1-Chg) • Delft Morning • Stena Wed 14:15 (£79.90) • Cambridge → Hitchin",
+      "transfersSummary": "Live Tue Bus (or 14:58 2nd-Cl Train €161) → Delft → Daylight Stena → Hitchin Wed!",
       "daysCount": 2,
       "nightsCount": 1,
       "recommendedDepDate": "2026-12-22",
-      "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "06:58 CET (EC 246)",
-      "overnightSummary": "Delft Canal Hotel (Tue Night Dec 22)",
-      "ferryOperator": "Hook of Holland → Harwich (Stena 14:15 DAYTIME Ferry)",
+      "departureStation": "Warszawa Zachodnia (08:50 / 13:50)",
+      "departureTimeLabel": "08:50 CET (£99) / 13:50 (1-Chg £103)",
+      "overnightSummary": "Coach Night + Delft Morning (or Wed 22:00 Cabin!)",
+      "ferryOperator": "Hook of Holland → Harwich (LIVE Stena Wed 14:15 £79.90!)",
       "ferrySummary": "6h 30m North Sea daylight crossing (NO cabin required!)",
-      "transitHours": 16.5,
+      "transitHours": 26.5,
       "ferryHours": 8,
-      "restHours": 16,
-      "totalDoorToDoorHours": 40.5,
+      "restHours": 4.5,
+      "totalDoorToDoorHours": 39,
       "arrivalStation": "Hitchin Station (via Cambridge)",
       "arrivalTimeLabel": "~22:45 GMT",
       "arrivalHour24": 22.75,
       "arrivalDayOffset": 1,
       "baseCosts": {
-        "continental": 180,
-        "seaFerry": 98,
-        "ukLocal": 22,
-        "hotels": 125,
+        "continental": 118,
+        "seaFerry": 95,
+        "ukLocal": 20,
+        "hotels": 0,
         "food": 70
       },
       "costRange": [
-        425,
-        580
+        285,
+        395
       ],
       "ratings": {
         "scenic": 5,
-        "comfort": 5,
-        "budget": 4
+        "comfort": 4,
+        "budget": 5
       },
       "dec22Status": {
         "level": "best",
-        "badge": "NEW Alternative • No Cabin Needed!",
-        "note": "Built specifically in case Stena overnight cabins are sold out tonight! Leave Tue at a civilized 06:58 (or 08:58), sleep in gorgeous Delft Tue night, sail Wed Dec 23 at 14:15 in daylight (no mandatory cabin!), and reach Hitchin Wed night skipping London!"
+        "badge": "LIVE BEST DEAL: Bus £99.47 + Stena Wed 14:15 £79.90 (No Cabin!)",
+        "note": "Verified live 19:47 CET: Avoids sold-out morning 2nd-class trains! Take Tue 08:50 West Stn (£99.47 / €118) or FASTEST 1-transfer 13:50 (£102.98 / €123 → arr Rotterdam 08:40 Wed!) OR Tue 14:58 2nd-class train (€160.99) → stroll Delft Wed morning → LIVE Stena Wed 14:15 Rail & Sail (£79.90 / ~€95 incl. UK train to Cambridge!) → Hitchin Wed ~22:45! Want a hotel/cabin? Sleep Delft or board Wed 22:00 Stena cabin (£146.90 / ~€175) → Hitchin Thu 09:55 AM!"
       },
-      "summary": "The #1 last-minute problem on Dec 22–23 is sold-out overnight ferry cabins — and this brand-new alternative eliminates that risk completely! Leave Warsaw at a comfortable 06:58 (or 08:58) Tue morning, sleep overnight in picturesque Delft (avoiding Amsterdam), enjoy a relaxed Dutch canal morning, then board Stena Line's 14:15 DAYTIME superferry on Wed Dec 23 (no cabin required!) straight to Harwich → Cambridge → Hitchin!",
+      "summary": "Hands-down the smartest live-verified deal tonight! Since Tue morning Warsaw–Berlin trains are 1st-class-only (€248–€258), take Tue 08:50 (£99.47 / €118) or the super-fast 1-transfer 13:50 FlixBus (£102.98 / €123, arr Rotterdam 08:40 Wed — OR 14:58 2nd-class train €160.99!), enjoy a relaxed morning coffee & canal walk in Delft, then sail LIVE Wed Dec 23 14:15 Stena Rail & Sail (£79.90 / ~€95 — NO cabin needed, UK rail to Cambridge included!) arriving Hitchin Wed night skipping London! Prefer a full night's sleep? Take Wed 22:00 Stena cabin (£146.90) instead!",
       "pros": [
         "Immune to sold-out overnight cabins — daytime 14:15 Stena crossing only needs a standard foot/Rail&Sail ticket!",
         "Civilized 06:58 or 08:58 Tue morning departure from Warszawa Centralna (no 04:58 alarm!)",
@@ -5284,26 +5332,6 @@ const TRIP_DATA = {
       "railSegments": [
         [
           [
-            52.2288,
-            21.0033
-          ],
-          [
-            52.408,
-            16.912
-          ],
-          [
-            52.5251,
-            13.3694
-          ],
-          [
-            52.3767,
-            9.741
-          ],
-          [
-            52.09,
-            5.11
-          ],
-          [
             51.9244,
             4.4692
           ],
@@ -5339,7 +5367,34 @@ const TRIP_DATA = {
           ]
         ]
       ],
-      "coachSegments": [],
+      "coachSegments": [
+        [
+          [
+            52.2196,
+            20.9628
+          ],
+          [
+            52.39,
+            16.91
+          ],
+          [
+            52.33,
+            13.38
+          ],
+          [
+            52.37,
+            9.73
+          ],
+          [
+            52.09,
+            5.11
+          ],
+          [
+            51.9244,
+            4.4692
+          ]
+        ]
+      ],
       "seaSegments": [
         [
           [
@@ -5359,26 +5414,26 @@ const TRIP_DATA = {
       "legs": [
         {
           "from": "Warsaw",
-          "to": "Delft",
-          "mode": "rail",
-          "modeLabel": "PKP EC 246 + DB ICE/IC",
-          "duration": "14h 00m",
+          "to": "Rotterdam / Delft",
+          "mode": "coach",
+          "modeLabel": "FlixBus 08:50 (£99) / 13:50 (£103)",
+          "duration": "23h 25m (18h 50m on 13:50!)",
           "coords": [
             [
-              52.2288,
-              21.0033
+              52.2196,
+              20.9628
             ],
             [
-              52.408,
-              16.912
+              52.39,
+              16.91
             ],
             [
-              52.5251,
-              13.3694
+              52.33,
+              13.38
             ],
             [
-              52.3767,
-              9.741
+              52.37,
+              9.73
             ],
             [
               52.09,
@@ -5464,72 +5519,68 @@ const TRIP_DATA = {
       ],
       "bookingLinks": [
         {
-          "label": "DB International (Warsaw → Delft Rail)",
-          "note": "EC 246 (06:58) / EC 48 (08:58)",
-          "url": "https://int.bahn.de/en"
-        },
-        {
-          "label": "FlixBus (Budget Tue 04:35 AM Bus Alt)",
-          "note": "Warsaw → Rotterdam (~€115)",
+          "label": "FlixBus (08:50 £99.47 / 13:50 1-Chg £102.98)",
+          "note": "Live verified — also 04:50 £96.97 & 20:20 Direct £104.99!",
           "url": "https://www.flixbus.co.uk/"
         },
         {
-          "label": "Stena Line Rail & Sail (14:15 Day Ferry)",
-          "note": "NO cabin required on Wed Dec 23!",
+          "label": "DB 2nd-Class Rail Alt (14:58 EC 42 €160.99)",
+          "note": "Earliest 2nd-class train — arr Rotterdam 07:44 Wed!",
+          "url": "https://int.bahn.de/en"
+        },
+        {
+          "label": "Stena Line Rail & Sail (Wed 14:15 £79.90 / 22:00 £146.90)",
+          "note": "LIVE OPEN — includes UK rail to Cambridge!",
           "url": "https://www.stenaline.co.uk/rail-and-sail/to-holland"
         },
         {
           "label": "Great Northern (Cambridge → Hitchin)",
-          "note": "Evening 35-min direct train",
+          "note": "35-min direct train",
           "url": "https://www.greatnorthernrail.com"
         }
       ],
       "itinerary": [
         {
-          "dayTitle": "Day 1 (Tue Dec 22): Warsaw 06:58 Train → Overnight in Delft",
+          "dayTitle": "Day 1 (Tue Dec 22): Live 08:50 (or Fast 13:50) Bus → Rotterdam",
           "offsetDays": 0,
-          "transitMeta": "14h 00m Rail (~€180 next-day) + Delft Hotel (€125)",
-          "operators": "PKP EC 246 → DB ICE/IC → NS Sprinter to Delft",
+          "transitMeta": "23h 25m (08:50 £99.47) or 18h 50m (13:50 1-Chg £102.98!)",
+          "operators": "FlixBus (or Tue 14:58 EC 42 2nd-Class Train €160.99)",
           "timeline": [
             {
-              "time": "06:58 CET",
-              "text": "Depart Warszawa Centralna on EC 246 (or 08:58 EC 48!) to Berlin Hbf (12:07 CET)."
+              "time": "08:50 CET",
+              "text": "Depart Warszawa Zachodnia on FlixBus (LIVE £99.47 / ~€118, arr 08:15 Wed) — OR pick the FASTEST 1-transfer 13:50 bus (£102.98 / ~€123, only 18h 50m, arr Rotterdam CS 08:40 Wed!) — OR Tue 14:58 EC 42 2nd-class train (€160.99, arr 07:44 Wed)!"
             },
             {
-              "time": "12:30 → 20:48 CET",
-              "text": "Westbound DB ICE/IC via Hannover/Utrecht to Rotterdam Centraal, then 13-min NS train to Delft."
-            },
-            {
-              "time": "21:10 CET",
-              "text": "Check into your Delft hotel (~€125) and enjoy a calm evening walk beside illuminated brick canals."
+              "time": "Overnight",
+              "text": "Cross Germany overnight into the Netherlands (or upgrade to 06:58 1st-class train €247.99 + Delft hotel Tue night!)."
             }
           ],
-          "highlight": "Budget swap: Catch Tue 04:35 CET morning FlixBus Warsaw → Rotterdam (~€115) if next-day DB tickets spike."
+          "highlight": "Total transport Warsaw → Hitchin is only ~€233 live (vs €527 with 1st-class morning train)!"
         },
         {
-          "dayTitle": "Day 2 (Wed Dec 23): Delft Morning → Stena 14:15 Day Ferry → Hitchin",
+          "dayTitle": "Day 2 (Wed Dec 23): Delft Morning → Stena 14:15 (£79.90) → Hitchin",
           "offsetDays": 1,
-          "transitMeta": "45m Metro + 6h 30m Daylight Ferry + 2h 30m UK Rail",
-          "operators": "RET Metro B → Stena Line 14:15 → Greater Anglia → Great Northern",
+          "transitMeta": "Delft Stroll + 6h 30m Stena Day Ferry (£79.90) + Cambridge → Hitchin",
+          "operators": "RET Metro B → Stena Hollandica 14:15 → Greater Anglia → Great Northern",
           "timeline": [
             {
-              "time": "08:30–11:45 CET",
-              "text": "Relaxed morning coffee, Dutch pancakes & Vermeer square walk in Delft!"
+              "time": "09:00–11:50 CET",
+              "text": "Drop bag at Rotterdam CS locker, hop 13 min to Delft for morning coffee, Dutch pancakes & Vermeer square canals!"
             },
             {
-              "time": "12:00 CET",
-              "text": "NS + RET Metro Line B straight to Hoek van Holland Haven (check-in opens 12:30, closes 13:30)."
+              "time": "12:15 CET",
+              "text": "RET Metro Line B straight to Hoek van Holland Haven (check-in closes 13:30)."
             },
             {
               "time": "14:15 CET → 19:45 GMT",
-              "text": "Sail across the North Sea in daylight (~€98 Rail & Sail — NO cabin required! Optional Stena Plus lounge +€24)."
+              "text": "Sail on Stena Hollandica (LIVE VERIFIED £79.90 / ~€95 Rail & Sail — NO cabin needed! Prefer to sleep in a bed? Stay all day in Delft & take LIVE Wed 22:00 Stena Britannica cabin £146.90 / ~€175 → Hitchin Thu 09:55 AM!)."
             },
             {
               "time": "20:18 → 22:45 GMT",
-              "text": "Greater Anglia Harwich → Ipswich → Cambridge + direct Great Northern arriving Hitchin ~22:45 GMT Wed Dec 23!"
+              "text": "Greater Anglia Harwich → Ipswich → Cambridge (included!) + Great Northern arriving Hitchin ~22:45 GMT Wed Dec 23!"
             }
           ],
-          "highlight": "WARNING: Only use the 14:15 daytime crossing on Wed Dec 23 — on Christmas Eve (Dec 24), UK trains stop around ~20:00 before this ferry's connections finish!"
+          "highlight": "Also works with Tue 20:20 DIRECT FlixBus (£104.99, 1 seat left, arr Rotterdam 16:35 Wed) → Wed 22:00 Stena cabin (£146.90)!"
         }
       ]
     },
@@ -5541,7 +5592,7 @@ const TRIP_DATA = {
         "sleeper"
       ],
       "name": "Utrecht Canals + DFDS IJmuiden–Newcastle → Direct ECML to Hitchin",
-      "badge": "NEW North Sea Backup • Skips London!",
+      "badge": "LIVE: DFDS Wed £133 / P&O Hull £147!",
       "color": "#4F46E5",
       "colorSoft": "rgba(79, 70, 229, 0.12)",
       "modesSummary": "PKP EC 246/48 • DB ICE • Utrecht Hotel • DFDS Overnight Ferry • LNER ECML → Hitchin",
@@ -5550,7 +5601,7 @@ const TRIP_DATA = {
       "nightsCount": 2,
       "recommendedDepDate": "2026-12-22",
       "departureStation": "Warszawa Centralna",
-      "departureTimeLabel": "06:58 CET (EC 246)",
+      "departureTimeLabel": "08:58 CET (1st Cl €240) / 12:58 (2nd Cl €171)",
       "overnightSummary": "Utrecht Hotel (Tue) + DFDS Cabin (Wed)",
       "ferryOperator": "IJmuiden → Newcastle (DFDS 16h 45m; or P&O Rotterdam→Hull)",
       "ferrySummary": "16h 45m North Sea mini-cruise ferry",
@@ -5563,15 +5614,15 @@ const TRIP_DATA = {
       "arrivalHour24": 13.5,
       "arrivalDayOffset": 2,
       "baseCosts": {
-        "continental": 180,
-        "seaFerry": 190,
+        "continental": 240,
+        "seaFerry": 158,
         "ukLocal": 68,
         "hotels": 125,
         "food": 85
       },
       "costRange": [
-        555,
-        760
+        440,
+        720
       ],
       "ratings": {
         "scenic": 5,
@@ -5580,8 +5631,8 @@ const TRIP_DATA = {
       },
       "dec22Status": {
         "level": "available",
-        "badge": "NEW Backup • Direct Down Hitchin's ECML!",
-        "note": "Ultimate backup if Stena Harwich & P&O Calais are full tonight! Sail Wed Dec 23 17:30 DFDS IJmuiden→Newcastle (or P&O Rotterdam→Hull 20:30), then ride LNER straight down the East Coast Main Line to Hitchin by ~13:30 GMT Christmas Eve!"
+        "badge": "LIVE: DFDS Wed £133 (~€158) & P&O Hull £147 (~€175) OPEN!",
+        "note": "Verified live 19:47 CET: Wed Dec 23 DFDS IJmuiden→Newcastle (17:30→09:15 Thu) is OPEN at £133 (~€158 incl. 2-bed cabin — cheaper than Stena!) AND P&O Rotterdam→Hull (20:30→07:00 Thu) is OPEN at £147 (~€175 cabin) or £74 (~€88 Sleep Lounge recliner)! Both land directly on Hitchin's East Coast Main Line!"
       },
       "summary": "A brilliant Hitchin-specific alternative if both Hook of Holland–Harwich and Calais–Dover sell out tonight! Because Hitchin sits directly on Britain's East Coast Main Line (ECML), arriving via northern England by overnight North Sea cruise-ferry (DFDS IJmuiden → Newcastle or P&O Rotterdam → Hull) lets you ride fast LNER trains straight south to Peterborough/Stevenage → Hitchin by ~13:30 GMT on Christmas Eve — zero London transfers!",
       "pros": [
@@ -5859,8 +5910,8 @@ const TRIP_DATA = {
           "operators": "PKP EC 246 → DB ICE/IC to Utrecht Centraal",
           "timeline": [
             {
-              "time": "06:58 CET",
-              "text": "Depart Warszawa Centralna on EC 246 (arr Berlin 12:07; or 08:58 EC 48)."
+              "time": "08:58 CET",
+              "text": "LIVE: Tue 08:58 EC 48 to Utrecht (arr 21:42, 2 transfers) is 1st-class-only at €239.99 (or take 12:58 EC 44 2nd class €170.99 arr Utrecht Wed 06:23 AM and skip the Tue hotel!)."
             },
             {
               "time": "12:30 → 19:42 CET",
@@ -5889,7 +5940,7 @@ const TRIP_DATA = {
             },
             {
               "time": "17:30 CET",
-              "text": "Sail out on DFDS overnight cruise-ferry (mandatory private en-suite cabin; onboard buffet, bar & duty-free)."
+              "text": "Sail on King Seaways (LIVE VERIFIED £133 / ~€158 incl. 2-bed inside cabin!). Alternative: P&O Rotterdam Europoort → Hull 20:30 → 07:00 Thu (£147 verified total with cabin, OR £74 with £25 Sleep Lounge Recliner!)."
             }
           ],
           "highlight": "P&O Backup: Rotterdam Europoort → Hull also runs its final pre-Christmas overnight sailing Wed Dec 23 at 20:30 (arr Hull 08:45 Thu Dec 24)!"
@@ -5921,10 +5972,10 @@ const TRIP_DATA = {
   "checklistItems": [
     {
       "id": "book-ferry-first-tonight",
-      "tag": "URGENT TONIGHT (DEC 21)",
+      "tag": "LIVE STATUS (DEC 21 19:47)",
       "urgent": true,
-      "title": "Lock In Your Ferry Cabin / Foot Slot FIRST Tonight!",
-      "detail": "Leaving tomorrow morning (Tue Dec 22): check live Stena cabin (Opt 1/6) or P&O foot-passenger (Opt 2/3/5/7/9/11) availability BEFORE buying train tickets. If Stena overnight cabins are sold out, switch immediately to Option 12 (Delft Hotel + Wed 14:15 Daytime Stena — zero cabin needed!)."
+      "title": "Morning Berlin Trains Are 1st-Class Only — Ferries Are STILL OPEN!",
+      "detail": "Live Chrome check (19:47 CET): Every Tue AM Warsaw–Berlin train (04:58–08:58) is 2nd-class SOLD OUT (1st class €240–€258; 10:58 fully sold out), and 09:35 FlixBuses are full. GREAT NEWS: Stena Tue 22:00 (£156.90), Wed 14:15 (£79.90), Wed 22:00 (£146.90), P&O Calais 09:50/15:00/19:00 (£30), DFDS Dieppe Thu 07:00 (£31), DFDS Newcastle Wed (£133), and P&O Hull Wed (£147 / £74 recliner) are ALL OPEN right now!"
     },
     {
       "id": "xmas-eve-cutoffs",
@@ -5945,7 +5996,7 @@ const TRIP_DATA = {
       "tag": "FERRY RULE",
       "urgent": true,
       "title": "P&O Calais Foot Passengers: Online-Only + Strict 90-Min Check-In",
-      "detail": "Only P&O carries foot passengers on Calais–Dover (~10:35, ~15:50, ~19:00; online booking only, NO walk-up tickets!). Check-in closes strictly 90 minutes before sailing with zero exceptions."
+      "detail": "LIVE VERIFIED: P&O Calais→Dover foot sailings run Wed at 09:50, 15:00, 19:00 (£30) and Thu Dec 24 at 09:50 & 15:00 ONLY (£30). Check-in closes strictly 90 min before (08:20 CET for the 09:50 boat!)."
     },
     {
       "id": "port-shuttles",
@@ -6139,7 +6190,6 @@ const TRIP_DATA = {
     }
   }
 };
-
 /* Attach curated 6-photo visual galleries and clear-cut per-stretch choices to all 13 routes */
 (function enrichRoutesWithVisualsAndChoices() {
   const URLS = {
@@ -6182,12 +6232,12 @@ const TRIP_DATA = {
   function stenaSeaChoices(isDaytime) {
     if (isDaytime) {
       return [
-        { badge: "Included in Plan", isPrimary: true, title: "Stena Line 14:15 DAYTIME Rail & Sail (No Cabin Needed!)", duration: "6h 30m (Wed Dec 23 14:15 CET → 19:45 GMT)", priceNote: "~€98 peak (incl. UK rail to Cambridge)", detail: "Zero cabin sold-out risk! Enjoy panoramic sea lounges, café & open deck in daylight (Wed Dec 23 only — NOT Dec 24!).", url: URLS.stena },
+        { badge: "Included in Plan", isPrimary: true, title: "Stena Line 14:15 DAYTIME Rail & Sail (No Cabin Needed!)", duration: "6h 30m (Wed Dec 23 14:15 CET → 19:45 GMT)", priceNote: "LIVE £79.90 (~€95, incl. UK rail to Cambridge)", detail: "Zero cabin sold-out risk! Enjoy panoramic sea lounges, café & open deck in daylight (Wed Dec 23 only — NOT Dec 24!).", url: URLS.stena },
         { badge: "Comfort Upgrade", isPrimary: false, title: "Stena Plus Lounge or Discounted Day Cabin", duration: "6h 30m daytime crossing", priceNote: "+€24 lounge / +€35 day cabin", detail: "Complimentary drinks, snacks & quiet sea-view armchairs, or a private day cabin for a nap.", url: URLS.stena }
       ];
     }
     return [
-      { badge: "Included in Plan", isPrimary: true, title: "Stena Line Overnight Inside Cabin (Dutchflyer Rail & Sail)", duration: "8h 30m (22:00 CET → 06:30 GMT)", priceNote: "~€195 Dec 22–23 peak (incl. Cambridge train)", detail: "Mandatory private en-suite cabin on night sailings (sails Tue Dec 22 & Wed Dec 23 — NOT Christmas Eve night!).", url: URLS.stena },
+      { badge: "Included in Plan", isPrimary: true, title: "Stena Line Overnight Inside Cabin (Dutchflyer Rail & Sail)", duration: "8h 30m (22:00 CET → 06:30 GMT)", priceNote: "LIVE £156.90 Tue / £146.90 Wed (~€187 / €175 incl. cabin & UK rail)", detail: "Mandatory private en-suite cabin on night sailings (sails Tue Dec 22 & Wed Dec 23 — NOT Christmas Eve night!).", url: URLS.stena },
       { badge: "If Cabins Sold Out", isPrimary: false, title: "Switch to Option 12: Sleep in Delft + Wed 14:15 Day Ferry", duration: "6h 30m Wed Dec 23 daylight crossing", priceNote: "~€98 ferry (no cabin needed!)", detail: "Instant zero-cabin backup if tonight's overnight cabins are already booked out.", url: URLS.stena },
       { badge: "Comfort Upgrade", isPrimary: false, title: "Outside Sea-View Cabin or Comfort Class", duration: "8h 30m overnight", priceNote: "+€25 – €55 over inside cabin", detail: "Adds a North Sea window view, extra floor space, and optional Stena Plus lounge access.", url: URLS.stena }
     ];
@@ -6195,7 +6245,7 @@ const TRIP_DATA = {
 
   function poSeaChoices(showEurostarNote) {
     const arr = [
-      { badge: "Included in Plan", isPrimary: true, title: "P&O Foot Passenger — Standard Lounges & Top Deck", duration: "1h 30m (+90m strict check-in)", priceNote: "~€38 – €46 Dec 23–24 peak (online only)", detail: "Approx 3 foot sailings/day (~10:35, ~15:50, ~19:00). On Dec 24 take the 10:35 AM boat so you beat UK evening rail closures!", url: URLS.po },
+      { badge: "Included in Plan", isPrimary: true, title: "P&O Foot Passenger — Standard Lounges & Top Deck", duration: "1h 30m (+90m strict check-in)", priceNote: "LIVE £30.00 (~€36 online, +port surcharge)", detail: "LIVE sailings: Wed 09:50, 15:00, 19:00; Thu Dec 24 09:50 & 15:00 ONLY. Check-in closes 08:20 for 09:50 boat!", url: URLS.po },
       { badge: "Comfort Upgrade", isPrimary: false, title: "P&O Club Lounge Upgrade", duration: "1h 30m crossing", priceNote: "+€18 – €24 onboard/online", detail: "Quieter forward-facing panorama armchairs with complimentary hot drinks, wine & pastries.", url: URLS.po }
     ];
     if (showEurostarNote) {
@@ -6255,13 +6305,13 @@ const TRIP_DATA = {
       if (dest.includes("harwich")) return stenaSeaChoices(route.id === "delft-daytime-stena");
       if (dest.includes("newcastle")) {
         return [
-          { badge: "Included in Plan", isPrimary: true, title: "DFDS Amsterdam (IJmuiden) → Newcastle Overnight Cabin", duration: "16h 45m (Wed Dec 23 17:30 → Thu Dec 24 09:15 GMT)", priceNote: "~€190 peak (mandatory en-suite cabin)", detail: "Full North Sea cruise-ferry with restaurants, bars & cabin; lands right on Hitchin's East Coast Main Line corridor!", url: URLS.dfdsNcl },
-          { badge: "Alternative Port", isPrimary: false, title: "P&O Rotterdam Europoort → Hull Overnight Cabin", duration: "12h 15m (Wed Dec 23 20:30 → Thu Dec 24 08:45 GMT)", priceNote: "~€195 – €340 peak (mandatory cabin)", detail: "Final pre-Christmas departure runs Wed Dec 23 20:30; Hull → Doncaster/Peterborough → Hitchin (~2h 45m).", url: URLS.poHull }
+          { badge: "Included in Plan", isPrimary: true, title: "DFDS Amsterdam (IJmuiden) → Newcastle Overnight Cabin", duration: "16h 45m (Wed Dec 23 17:30 → Thu Dec 24 09:15 GMT)", priceNote: "LIVE £133 Wed (~€158) / £175 Tue (~€208) incl. cabin", detail: "Full North Sea cruise-ferry with restaurants, bars & cabin; lands right on Hitchin's East Coast Main Line corridor!", url: URLS.dfdsNcl },
+          { badge: "Alternative Port", isPrimary: false, title: "P&O Rotterdam Europoort → Hull Overnight Cabin", duration: "12h 15m (Wed Dec 23 20:30 → Thu Dec 24 08:45 GMT)", priceNote: "LIVE £147 cabin (~€175) or £74 recliner (~€88)!", detail: "Final pre-Christmas departure runs Wed Dec 23 20:30; Hull → Doncaster/Peterborough → Hitchin (~2h 45m).", url: URLS.poHull }
         ];
       }
       if (dest.includes("newhaven")) {
         return [
-          { badge: "Included in Plan", isPrimary: true, title: "DFDS Early Christmas Eve Sailing (~07:00 CET) + Lounge", duration: "4h 00m (Thu Dec 24 ~07:00 CET → ~10:00 GMT)", priceNote: "~€55 peak (20% student/youth discount)", detail: "Sleep in Dieppe Wed night so you walk straight onto the early Christmas Eve boat (check exact tidal time on dfds.com).", url: URLS.dfds },
+          { badge: "Included in Plan", isPrimary: true, title: "DFDS Early Christmas Eve Sailing (~07:00 CET) + Lounge", duration: "4h 00m (Thu Dec 24 ~07:00 CET → ~10:00 GMT)", priceNote: "LIVE £31.00 (~€37) Thu 07:00 ONLY (Wed 06:00 £31 / 18:00 £39)", detail: "Sleep in Dieppe Wed night so you walk straight onto the early Christmas Eve boat (check exact tidal time on dfds.com).", url: URLS.dfds },
           { badge: "Comfort Upgrade", isPrimary: false, title: "DFDS Private 4-Hour Day Cabin", duration: "4h 00m crossing", priceNote: "+€30 – €45 cabin add-on", detail: "Catch up on morning sleep in a private en-suite bed before docking at Newhaven.", url: URLS.dfds }
         ];
       }
@@ -6311,7 +6361,7 @@ const TRIP_DATA = {
         ];
       }
       return [
-        { badge: "Included in Plan", isPrimary: true, title: "PKP EC 248 (04:58) / EC 246 (06:58) + DB ICE → " + leg.to, duration: leg.duration, priceNote: "~€165 – €210 next-day DB fare", detail: "Book as ONE through-ticket on int.bahn.de so EU rail passenger rights cover you if any connection is delayed.", url: route.id === "erfurt-arras-ferry" ? URLS.pkp : URLS.db },
+        { badge: "Included in Plan", isPrimary: true, title: "PKP EC 248 (04:58) / EC 246 (06:58) + DB ICE → " + leg.to, duration: leg.duration, priceNote: "LIVE: AM 2nd Cl SOLD OUT — 1st Cl €240–€258 (2nd Cl from 12:58 €171 / 14:58 €161)", detail: "Book as ONE through-ticket on int.bahn.de so EU rail passenger rights cover you if any connection is delayed.", url: route.id === "erfurt-arras-ferry" ? URLS.pkp : URLS.db },
         { badge: "Budget Swap", isPrimary: false, title: "Tue Morning FlixBus (Warszawa Zachodnia → " + leg.to + ")", duration: "~16h – 22h", priceNote: "~€110 – €145 (saves ~€50–€70)", detail: "Good fallback if next-day DB Flexpreis exceeds €210 tonight.", url: URLS.flix }
       ];
     }
