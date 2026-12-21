@@ -5,9 +5,9 @@
 
   const state = {
     currency: "EUR",
-    bookingTier: "midDec",
+    bookingTier: "lastMinute",
     travelers: 1,
-    departureDate: "2026-12-20",
+    departureDate: "2026-12-22",
     activeFilter: "all",
     sortBy: "default",
     selectedRouteId: null, // null = show all visible routes on map
@@ -39,11 +39,23 @@
     });
   }
 
-  function isOnTimeForDec22(route) {
+  function getArrivalStatus(route) {
     const [y, m, d] = state.departureDate.split("-").map(Number);
     const arrival = new Date(Date.UTC(y, m - 1, d + route.arrivalDayOffset));
-    const target = new Date(Date.UTC(2026, 11, 22));
-    return arrival <= target;
+    const arrDay = arrival.getUTCDate();
+    const arrMonth = arrival.getUTCMonth() + 1;
+    const hr = typeof route.arrivalHour24 === "number" ? route.arrivalHour24 : 15;
+
+    if (arrMonth === 12 && arrDay >= 25) {
+      return { cssClass: "arrival-blocked", suffix: "✕ NO UK Rail/Ferries (Xmas Day!)" };
+    }
+    if (arrMonth === 12 && arrDay === 24) {
+      if (route.id === "delft-daytime-stena" || hr >= 17.5) {
+        return { cssClass: "arrival-late", suffix: "⚠ Tight/Past Dec 24 ~20:00 Rail Cutoff" };
+      }
+      return { cssClass: "arrival-on-time", suffix: "✓ Safe Xmas Eve" };
+    }
+    return { cssClass: "arrival-on-time", suffix: "✓ Full UK Rail" };
   }
 
   function computeRouteCosts(route) {
@@ -69,15 +81,20 @@
   }
 
   function updateHeroKpis() {
-    const coachCosts = computeRouteCosts(TRIP_DATA.routes[3]);
-    const sleeperCosts = computeRouteCosts(TRIP_DATA.routes[0]);
-    const brugesCosts = computeRouteCosts(TRIP_DATA.routes[1]);
-    const lilleCosts = computeRouteCosts(TRIP_DATA.routes[4]);
+    const coachRoute = TRIP_DATA.routes.find((r) => r.id === "direct-coach-ferry") || TRIP_DATA.routes[3];
+    const sleeperRoute = TRIP_DATA.routes.find((r) => r.id === "dutchflyer-sleeper") || TRIP_DATA.routes[0];
+    const daytimeRoute = TRIP_DATA.routes.find((r) => r.id === "delft-daytime-stena") || TRIP_DATA.routes[11];
 
-    document.getElementById("kpiLowestCost").textContent = formatMoney(coachCosts.total);
-    document.getElementById("kpiSleeperCost").textContent = formatMoney(sleeperCosts.total);
-    document.getElementById("kpiBrugesCost").textContent =
-      `${formatMoney(brugesCosts.total)} / ${formatMoney(lilleCosts.total)}`;
+    const coachCosts = computeRouteCosts(coachRoute);
+    const sleeperCosts = computeRouteCosts(sleeperRoute);
+    const daytimeCosts = daytimeRoute ? computeRouteCosts(daytimeRoute) : sleeperCosts;
+
+    const elLow = document.getElementById("kpiLowestCost");
+    const elSleep = document.getElementById("kpiSleeperCost");
+    const elDay = document.getElementById("kpiDaytimeCost");
+    if (elLow) elLow.textContent = formatMoney(coachCosts.total);
+    if (elSleep) elSleep.textContent = formatMoney(sleeperCosts.total);
+    if (elDay) elDay.textContent = formatMoney(daytimeCosts.total);
 
     const tierLabel = TRIP_DATA.bookingTiers[state.bookingTier].label;
     document.getElementById("costChartHint").textContent =
@@ -476,10 +493,13 @@
 
     getSortedRoutes(getFilteredRoutes()).forEach((route) => {
       const costs = computeRouteCosts(route);
-      const onTime = isOnTimeForDec22(route);
+      const arrStatus = getArrivalStatus(route);
       const depDateStr = addDaysIso(state.departureDate, 0);
       const arrDateStr = addDaysIso(state.departureDate, route.arrivalDayOffset);
       const isSelected = state.selectedRouteId === route.id;
+      const statusHtml = route.dec22Status
+        ? `<div class="status-strip status-${route.dec22Status.level}"><strong>${route.dec22Status.badge}:</strong> ${route.dec22Status.note}</div>`
+        : "";
 
       const card = document.createElement("article");
       card.className = `route-card${isSelected ? " active" : ""}`;
@@ -541,10 +561,11 @@
             <span class="schedule-station">${route.departureStation}</span>
           </div>
           <div class="schedule-row">
-            <span><span class="schedule-label">Arrive:</span> <span class="arrival-pill ${onTime ? "arrival-on-time" : "arrival-late"}">${arrDateStr} · ${route.arrivalTimeLabel} ${onTime ? "✓" : "(After Dec 22)"}</span></span>
+            <span><span class="schedule-label">Arrive:</span> <span class="arrival-pill ${arrStatus.cssClass}">${arrDateStr} · ${route.arrivalTimeLabel} ${arrStatus.suffix}</span></span>
             <span class="schedule-station">${route.arrivalStation}</span>
           </div>
         </div>
+        ${statusHtml}
 
         <div class="route-metrics">
           <div class="metric-item">
@@ -685,7 +706,7 @@
             x: {
               stacked: true,
               beginAtZero: true,
-              title: { display: true, text: "Total Elapsed Hours (Departure to London Arrival)" }
+              title: { display: true, text: "Total Elapsed Hours (Departure to Hitchin Arrival)" }
             },
             y: { stacked: true, grid: { display: false } }
           }
@@ -714,7 +735,7 @@
 
     const route = TRIP_DATA.routes.find((r) => r.id === state.itineraryRouteId) || TRIP_DATA.routes[0];
     const costs = computeRouteCosts(route);
-    const onTime = isOnTimeForDec22(route);
+    const arrStatus = getArrivalStatus(route);
     const depStr = addDaysIso(state.departureDate, 0);
     const arrivalStr = addDaysIso(state.departureDate, route.arrivalDayOffset);
 
@@ -732,7 +753,7 @@
           <div class="day-card" style="--route-color:${route.color}">
             <div class="day-card-head">
               <h4>${day.dayTitle}</h4>
-              <span class="arrival-pill ${onTime ? "arrival-on-time" : "arrival-late"}">${dayDate}</span>
+              <span class="arrival-pill ${arrStatus.cssClass}">${dayDate}</span>
             </div>
             <div class="day-meta">${day.transitMeta}<br/><strong>Operators:</strong> ${day.operators}</div>
             <ul class="timeline-list">${itemsHtml}</ul>
@@ -815,6 +836,7 @@
           <span class="route-tag" style="color:${route.color}">Option ${route.number} • ${route.badge}</span>
           <h3>${route.name}</h3>
           <p style="font-size:0.9rem;color:#334155;margin-top:0.3rem;">${route.summary}</p>
+          ${route.dec22Status ? `<div class="status-strip status-${route.dec22Status.level}" style="margin-top:0.65rem;"><strong>${route.dec22Status.badge}:</strong> ${route.dec22Status.note}</div>` : ""}
         </div>
         <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.65rem;align-content:center;">
           <div class="pc-box" style="background:#fff;">
@@ -948,7 +970,7 @@
 
     getSortedRoutes(TRIP_DATA.routes).forEach((route) => {
       const costs = computeRouteCosts(route);
-      const onTime = isOnTimeForDec22(route);
+      const arrStatus = getArrivalStatus(route);
       const depStr = addDaysIso(state.departureDate, 0);
       const arrStr = addDaysIso(state.departureDate, route.arrivalDayOffset);
 
@@ -974,8 +996,8 @@
         <td><strong>${formatMoney(costs.perPerson)}</strong></td>
         <td>
           <strong>${route.arrivalStation}</strong><br/>
-          <span class="arrival-pill ${onTime ? "arrival-on-time" : "arrival-late"}" style="display:inline-block;margin-top:4px;">
-            ${arrStr} ${route.arrivalTimeLabel} ${onTime ? "✓" : ""}
+          <span class="arrival-pill ${arrStatus.cssClass}" style="display:inline-block;margin-top:4px;">
+            ${arrStr} ${route.arrivalTimeLabel} ${arrStatus.suffix}
           </span>
         </td>
         <td>
@@ -1138,9 +1160,9 @@
 
     document.getElementById("resetControlsBtn").addEventListener("click", () => {
       state.currency = "EUR";
-      state.bookingTier = "midDec";
+      state.bookingTier = "lastMinute";
       state.travelers = 1;
-      state.departureDate = "2026-12-20";
+      state.departureDate = "2026-12-22";
       state.activeFilter = "all";
       state.sortBy = "default";
       state.selectedRouteId = null;
@@ -1149,9 +1171,9 @@
 
       document.querySelectorAll("#currencyToggle button").forEach((b) => b.classList.toggle("active", b.dataset.currency === "EUR"));
       document.querySelectorAll("#travelersToggle button").forEach((b) => b.classList.toggle("active", b.dataset.travelers === "1"));
-      document.querySelectorAll("#departureToggle button").forEach((b) => b.classList.toggle("active", b.dataset.dep === "2026-12-20"));
+      document.querySelectorAll("#departureToggle button").forEach((b) => b.classList.toggle("active", b.dataset.dep === "2026-12-22"));
       document.querySelectorAll("#routeFilterPills button").forEach((b) => b.classList.toggle("active", b.dataset.filter === "all"));
-      tierSelect.value = "midDec";
+      tierSelect.value = "lastMinute";
       sortSelect.value = "default";
 
       updateMapStyles();

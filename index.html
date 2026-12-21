@@ -35,7 +35,7 @@
     <div class="container phase-nav-inner">
       <a class="phase-brand" href="index.html">Warsaw &rarr; Hitchin Atlas</a>
       <div class="phase-links">
-        <a href="index.html" class="phase-link active" aria-current="page">Phase 1: Warsaw &rarr; Hitchin (Dec 20–22)</a>
+        <a href="index.html" class="phase-link active" aria-current="page">Phase 1: Warsaw &rarr; Hitchin (Dec 22–24)</a>
         <a href="hitchin-phase2.html" class="phase-link">Phase 2: What to Do from Hitchin (Dec 23–27)</a>
       </div>
     </div>
@@ -45,38 +45,38 @@
   <header class="hero">
     <div class="container hero-inner">
       <div class="hero-top-row">
-        <span class="pill-badge">Dec 20–22, 2026 • 100% Public Transport &amp; Ferry Atlas</span>
+        <span class="pill-badge">Updated Dec 21 Evening • Leaving Tomorrow Morning (Tue Dec 22, 2026)</span>
         <span class="pill-badge pill-docs">EU TRC + UK Visa Ready • No £20 ETA Needed</span>
       </div>
 
       <div class="hero-grid">
         <div>
-          <h1>Warsaw to Hitchin (UK)<br /><span>Rail, Coach &amp; Ferry Trip Planner</span></h1>
+          <h1>Warsaw to Hitchin (UK)<br /><span>Tue Dec 22 Morning Rail, Bus &amp; Ferry Planner</span></h1>
           <p class="hero-subtitle">
-            Eleven car-free December itineraries using EuroCity/ICE/TER trains, overnight coaches, and foot-passenger Channel or North Sea ferries — including Harwich → Cambridge → Hitchin routes that skip London completely, plus 33-minute Thameslink connections from St Pancras.
+            Thirteen car-free itineraries updated for <strong>tomorrow morning (Tue, Dec 22, 2026)</strong> — with live next-day peak fare estimates, adapted morning train schedules (EC 248 04:58 / EC 246 06:58), Christmas Eve (Dec 24) UK rail &amp; ferry cutoffs, and brand-new backup ferries (Option 12 Daytime Stena with zero cabin needed &amp; Option 13 DFDS Newcastle direct down Hitchin's ECML!).
           </p>
         </div>
 
         <div class="hero-kpi-grid" id="heroKpis">
           <div class="kpi-card">
-            <span class="kpi-label">Lowest Total Cost</span>
-            <strong class="kpi-value" id="kpiLowestCost">€170</strong>
-            <span class="kpi-sub">Option 4 • Coach + Victoria + Hitchin</span>
+            <span class="kpi-label">Top Tomorrow AM Pick</span>
+            <strong class="kpi-value" id="kpiSleeperCost">€457</strong>
+            <span class="kpi-sub">Opt 1 • Tue 04:58 → Hitchin Wed 09:55</span>
           </div>
           <div class="kpi-card">
-            <span class="kpi-label">Skips London Completely</span>
-            <strong class="kpi-value" id="kpiSleeperCost">€337</strong>
-            <span class="kpi-sub">Option 1 • Harwich → Cambridge ~09:55</span>
+            <span class="kpi-label">No-Cabin Backup (NEW)</span>
+            <strong class="kpi-value" id="kpiDaytimeCost">€495</strong>
+            <span class="kpi-sub">Opt 12 • Delft Hotel + Wed 14:15 Ferry</span>
           </div>
           <div class="kpi-card">
-            <span class="kpi-label">Bruges or Vieux-Lille</span>
-            <strong class="kpi-value" id="kpiBrugesCost">€316 / €322</strong>
-            <span class="kpi-sub">Options 2 &amp; 5 • + 33m Thameslink</span>
+            <span class="kpi-label">Lowest Total Budget</span>
+            <strong class="kpi-value" id="kpiLowestCost">€240</strong>
+            <span class="kpi-sub">Opt 4 • Tue AM Bus (1-Chg) / PM Direct</span>
           </div>
           <div class="kpi-card kpi-urgent">
-            <span class="kpi-label">Foot-Passenger Rule</span>
-            <strong class="kpi-value">90m Cutoff</strong>
-            <span class="kpi-sub">P&amp;O Calais–Dover online only</span>
+            <span class="kpi-label">Xmas Eve Hard Cutoff</span>
+            <strong class="kpi-value">~20:00 GMT</strong>
+            <span class="kpi-sub">Dec 24 UK trains stop; 0 trains Dec 25–26</span>
           </div>
         </div>
       </div>
@@ -107,9 +107,9 @@
         <div class="control-group">
           <label for="bookingTierSelect">Ticket Booking Window</label>
           <select id="bookingTierSelect">
-            <option value="advance">Advance Saver (-15%)</option>
-            <option value="midDec" selected>Mid-Dec Typical (Base)</option>
-            <option value="lastMinute">Last-Minute Peak (+30%)</option>
+            <option value="lateSaver">Remaining Promo / Saver (-12%)</option>
+            <option value="lastMinute" selected>Tomorrow Dec 22 Peak (Base)</option>
+            <option value="walkUpFlex">Walk-Up Flexpreis / Peak (+20%)</option>
           </select>
         </div>
 
@@ -126,10 +126,15 @@
         <div class="control-group">
           <label>Departure Date</label>
           <div class="segmented" id="departureToggle" role="group" aria-label="Departure Date">
-            <button type="button" data-dep="2026-12-20" class="active">Sun Dec 20</button>
-            <button type="button" data-dep="2026-12-21">Mon Dec 21</button>
+            <button type="button" data-dep="2026-12-22" class="active">Tue Dec 22 (Tomorrow AM)</button>
+            <button type="button" data-dep="2026-12-23">Wed Dec 23</button>
           </div>
         </div>
+      </div>
+
+      <div class="dec22-alert-banner">
+        <strong>Action Plan for Tonight (Mon Dec 21) &rarr; Tomorrow Morning (Tue Dec 22):</strong>
+        <span>(1) Book your <strong>ferry slot FIRST tonight</strong> (if Stena Tue cabins are sold out, pick <strong>Option 12: Delft Hotel + Wed 14:15 Daytime Stena</strong> — zero cabin needed!). (2) Old evening buses (Options 2 &amp; 5) are upgraded to <strong>Tue 04:58 EC 248 trains</strong> arriving Hitchin Wed Dec 23. (3) On <strong>Christmas Eve (Thu Dec 24)</strong>, UK trains stop ~20:00 — catch P&amp;O's <strong>10:35 AM</strong> boat, Stena's Wed 22:00 boat, or sleep in Dieppe for DFDS 07:00!</span>
       </div>
     </section>
 
@@ -137,28 +142,29 @@
     <section class="atlas-section" aria-label="Interactive Route Map and Options">
       <div class="section-head">
         <div>
-          <h2>Transit Map &amp; Option Explorer (11 Routes)</h2>
-          <p>Click any option card to isolate its rail lines, coach segments, and ferry crossing. Use the top-right map control to switch free Esri Street / OpenStreetMap / Terrain layers or toggle major Europe &amp; UK cities.</p>
+          <h2>Transit Map &amp; Option Explorer (13 Routes)</h2>
+          <p>Click any option card or map line to isolate its rail lines, coach segments, ferry crossing, and tomorrow-morning Dec 22 availability notes.</p>
         </div>
         <div class="map-actions">
           <button type="button" class="btn-outline" id="recenterMapBtn">Recenter Europe &amp; UK</button>
-          <button type="button" class="btn-secondary" id="compareAllBtn">Show All 11 Routes</button>
+          <button type="button" class="btn-secondary" id="compareAllBtn">Show All 13 Routes</button>
         </div>
       </div>
 
       <div class="filter-sort-bar">
         <div class="filter-pills" id="routeFilterPills" role="group" aria-label="Filter route options">
-          <button type="button" data-filter="all" class="active">All 11 Options</button>
+          <button type="button" data-filter="all" class="active">All 13 Options</button>
+          <button type="button" data-filter="tomorrow-best">Best for Tue AM (Wed Arrival)</button>
           <button type="button" data-filter="rail">100% Rail + Ferry</button>
           <button type="button" data-filter="coach">Coach + Ferry</button>
-          <button type="button" data-filter="sleeper">North Sea Sleeper</button>
-          <button type="button" data-filter="budget">Best Value (&le; &euro;345)</button>
+          <button type="button" data-filter="sleeper">North Sea Ferries</button>
+          <button type="button" data-filter="budget">Lowest Budget</button>
         </div>
 
         <div class="sort-control">
           <label for="sortRoutesSelect">Sort By</label>
           <select id="sortRoutesSelect">
-            <option value="default" selected>Option Order (#1–#11)</option>
+            <option value="default" selected>Option Order (#1–#13)</option>
             <option value="cost-asc">Cost: Low &rarr; High</option>
             <option value="cost-desc">Cost: High &rarr; Low</option>
             <option value="time-asc">Time: Fastest Door-to-Door</option>
@@ -234,7 +240,7 @@
       <div class="section-head">
         <div>
           <h2>Side-by-Side Comparison Matrix</h2>
-          <p>All eleven public-transport options compared across Warsaw departures, transfers, ferry crossings, total budget, and Hitchin arrival times.</p>
+          <p>All thirteen public-transport options compared across Tue Dec 22 Warsaw departures, transfers, ferry crossings, next-day peak budget, and Hitchin arrival times.</p>
         </div>
       </div>
       <div class="table-scroll">
@@ -279,7 +285,7 @@
 
   <footer class="footer container">
     <p>
-      Warsaw → Hitchin (UK) Public Transport Atlas • Built Dec 12, 2026 • Estimated mid-December fares for PKP/DB rail, FlixBus/Sindbad coaches, Stena Line Dutchflyer, P&amp;O/DFDS ferries, and Great Northern / Thameslink trains to Hitchin • <a href="hitchin-phase2.html">Next: Phase 2 — What to Do from Hitchin (Dec 23–27) &rarr;</a>
+      Warsaw → Hitchin (UK) Public Transport Atlas • Updated Mon Dec 21, 2026 for Tue Dec 22 Morning Departures • Next-day peak estimates for PKP/DB rail, FlixBus/Sindbad coaches, Stena Line / P&amp;O / DFDS ferries, and Great Northern / Thameslink / LNER trains to Hitchin • <a href="hitchin-phase2.html">Next: Phase 2 — What to Do from Hitchin (Dec 23–27) &rarr;</a>
     </p>
   </footer>
 
