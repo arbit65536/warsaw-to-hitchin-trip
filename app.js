@@ -81,13 +81,13 @@
   }
 
   function updateHeroKpis() {
-    const coachRoute = TRIP_DATA.routes.find((r) => r.id === "direct-coach-ferry") || TRIP_DATA.routes[3];
-    const sleeperRoute = TRIP_DATA.routes.find((r) => r.id === "dutchflyer-sleeper") || TRIP_DATA.routes[0];
-    const daytimeRoute = TRIP_DATA.routes.find((r) => r.id === "delft-daytime-stena") || TRIP_DATA.routes[11];
+    const coachRoute = TRIP_DATA.routes.find((r) => r.id === "direct-coach-ferry") || TRIP_DATA.routes[TRIP_DATA.routes.length - 1];
+    const sleeperRoute = TRIP_DATA.routes.find((r) => r.id === "delft-wed-stena-cabin") || TRIP_DATA.routes[1];
+    const daytimeRoute = TRIP_DATA.routes.find((r) => r.id === "delft-daytime-stena") || TRIP_DATA.routes[0];
 
     const coachCosts = computeRouteCosts(coachRoute);
     const sleeperCosts = computeRouteCosts(sleeperRoute);
-    const daytimeCosts = daytimeRoute ? computeRouteCosts(daytimeRoute) : sleeperCosts;
+    const daytimeCosts = computeRouteCosts(daytimeRoute);
 
     const elLow = document.getElementById("kpiLowestCost");
     const elSleep = document.getElementById("kpiSleeperCost");
