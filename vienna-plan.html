@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Active Plan: Vienna &amp; Austria → Hitchin (Dec 22–24, 2026)</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared 3-Page Navigation Bar -->
+  <nav class="phase-nav" aria-label="Trip Phase Navigation">
+    <div class="container phase-nav-inner">
+      <a class="phase-brand" href="vienna-plan.html">Warsaw &rarr; Hitchin Atlas</a>
+      <div class="phase-links">
+        <a href="vienna-plan.html" class="phase-link active" aria-current="page">Active Plan: Vienna &rarr; Hitchin (Dec 22–24)</a>
+        <a href="index.html" class="phase-link">All Ferry/Bus Alternatives</a>
+        <a href="hitchin-phase2.html" class="phase-link">Phase 2: From Hitchin (Dec 23–27)</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-top-row">
+        <span class="pill-badge">BOOKED ✓ EC 103 Polonia · Tue Dec 22 (05:33 Warsaw &rarr; 13:49 Wien Hbf)</span>
+        <span class="pill-badge pill-docs">Libraries, Churches &amp; £26–£42 Flights to Hitchin</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Vienna &amp; Austria Final Plan<br /><span>From 14:00 Tomorrow &rarr; Hitchin (Dec 22–24)</span></h1>
+          <p class="hero-subtitle">
+            Your train to Vienna is booked! Here is your concrete step-by-step schedule from the moment you step off <strong>EC 103 Polonia at 13:49 tomorrow</strong> — comparing <strong>1 Night vs 2 Nights</strong>, concrete <strong>Wed Dec 23 Austrian day trips</strong> (Melk Abbey, Semmering Alps, Salzburg, or Bratislava), and the <strong>£42 direct Bratislava &rarr; London Luton</strong> shortcut!
+          </p>
+        </div>
+
+        <div class="hero-kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Booked Train</span>
+            <strong class="kpi-value">13:49 CET</strong>
+            <span class="kpi-sub">EC 103 Polonia arrives Wien Hbf Tue</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Best Direct Luton Flight</span>
+            <strong class="kpi-value" id="viennaKpiLuton">£42</strong>
+            <span class="kpi-sub">Wizz Air BTS &rarr; LTN (Thu 09:15)</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Cheapest Stansted Flight</span>
+            <strong class="kpi-value" id="viennaKpiStn">£26</strong>
+            <span class="kpi-sub">Ryanair BTS &rarr; STN (Thu 11:40)</span>
+          </div>
+          <div class="kpi-card kpi-urgent">
+            <span class="kpi-label">Tue Afternoon Priority</span>
+            <strong class="kpi-value">Before 18:00</strong>
+            <span class="kpi-sub">Prunksaal Library &amp; Karlskirche close 18:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Section 1: 1 Night vs 2 Nights Decision -->
+    <section class="card itinerary-section" aria-label="1 Night vs 2 Nights Decision">
+      <div class="controls-header" style="margin-bottom:1rem;">
+        <div>
+          <h2>Decision 1: Stay 1 Night or 2 Nights in Austria?</h2>
+          <p>Surprisingly, <strong>2 Nights costs almost the exact same as 1 Night</strong> because flying from Bratislava Airport (BTS, ~1h bus from Vienna) saves £55–£115 on the flight — paying for your second hotel night!</p>
+        </div>
+        <div class="segmented" id="viennaCurrencyToggle" role="group" aria-label="Currency">
+          <button type="button" data-currency="EUR" class="active">EUR (€)</button>
+          <button type="button" data-currency="GBP">GBP (£)</button>
+          <button type="button" data-currency="PLN">PLN (zł)</button>
+        </div>
+      </div>
+
+      <div class="stay-compare-grid" id="stayCompareGrid"></div>
+    </section>
+
+    <!-- Section 2: Concrete Tue Dec 22 Timeline (From 14:00) -->
+    <section class="card itinerary-section" aria-label="Tuesday Dec 22 Afternoon and Evening in Vienna">
+      <div class="itinerary-top">
+        <div>
+          <h2>Tomorrow Afternoon (Tue, Dec 22 · From 14:00): Vienna Libraries, Churches &amp; Markets</h2>
+          <p>Exact walking &amp; U-Bahn sequence designed around <strong>18:00 closing times</strong> for Karlskirche and the Austrian National Library (*Prunksaal*). Forecast: <strong>8°C, mostly dry, 0 cm snow</strong>.</p>
+        </div>
+      </div>
+
+      <div class="itinerary-gallery p2-photo-grid" style="margin-bottom:1.25rem;" id="tuesdayPhotos"></div>
+      <div class="vienna-timeline-grid" id="tuesdayTimelineGrid"></div>
+    </section>
+
+    <!-- Section 3: Interactive Wed Dec 23 Austrian Day-Trip Explorer + Map -->
+    <section class="atlas-section" aria-label="Wednesday Dec 23 Austrian Day Trips and Map">
+      <div class="section-head">
+        <div>
+          <h2>Wednesday, Dec 23 (If Staying 2 Nights): 4 Concrete Day-Trip Options</h2>
+          <p>All trains depart directly from <strong>Wien Hbf</strong> (same station where EC 103 arrives!). Click any card or map route to inspect exact train durations, weather/greenery, schedule, and booking links.</p>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="btn-outline" id="viennaResetMapBtn">Show All Austrian Routes</button>
+        </div>
+      </div>
+
+      <div class="atlas-grid">
+        <div class="route-cards-col" id="wedCardsContainer"></div>
+
+        <div class="map-col card">
+          <div id="viennaMap" aria-label="Interactive map of Vienna, Melk Abbey, Semmering, Salzburg, and Bratislava Airport"></div>
+          <div class="map-legend">
+            <span class="legend-item"><i class="line-solid"></i> Austrian Day-Trip Train / Airport Hop</span>
+            <span class="legend-item"><i class="dot-major"></i> Wien Hbf Base &amp; Landmarks</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card itinerary-section" id="wedDetailBox" style="margin-top:1.25rem;"></div>
+    </section>
+
+    <!-- Section 4: Vienna -> Bratislava Airport (BTS) & UK Arrival -> Hitchin Guide -->
+    <section class="card itinerary-section" aria-label="Bratislava Airport Convenience and UK Transfer Guide">
+      <div class="itinerary-top">
+        <div>
+          <h2>Getting to Bratislava Airport (BTS) &amp; Reaching Hitchin on Dec 23–24</h2>
+          <p>Exact step-by-step airport transfers on both the Austrian/Slovak side and the UK side (London Luton &amp; Stansted &rarr; Hitchin).</p>
+        </div>
+      </div>
+
+      <div id="airportTransferGuide"></div>
+
+      <div class="booking-links-panel" style="margin-top:1.25rem;margin-bottom:0;">
+        <h4>Verified Official Booking &amp; Attraction Links</h4>
+        <div class="booking-links-grid" id="viennaOfficialLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      Active Plan: Vienna &amp; Austria &rarr; Hitchin (Dec 22–24, 2026) • <a href="index.html">View Ferry/Bus Alternatives</a> • <a href="hitchin-phase2.html">Phase 2: What to Do from Hitchin (Dec 23–27) &rarr;</a>
+    </p>
+  </footer>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close photo">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCredit"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="vienna-data.js"></script>
+  <script src="vienna-app.js"></script>
+</body>
+</html>

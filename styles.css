@@ -2212,3 +2212,69 @@ p {
   background: #fee2e2;
   color: #991b1b;
 }
+
+/* Active Plan: Vienna & Austria Page */
+.stay-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.stay-option-card {
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 1.15rem 1.25rem;
+  background: #ffffff;
+}
+
+.stay-option-card.is-recommended {
+  border-color: #0f766e;
+  box-shadow: 0 10px 26px -14px rgba(15, 118, 110, 0.32);
+  background: linear-gradient(180deg, rgba(15, 118, 110, 0.04), #ffffff 42%);
+}
+
+.stay-option-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.45rem;
+}
+
+.vienna-timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.vienna-detail-split {
+  display: grid;
+  grid-template-columns: 0.95fr 1.35fr;
+  gap: 1.1rem;
+  align-items: start;
+}
+
+#viennaMap {
+  width: 100%;
+  flex: 1;
+  min-height: 620px;
+  z-index: 1;
+}
+
+@media (max-width: 1080px) {
+  .stay-compare-grid,
+  .vienna-detail-split {
+    grid-template-columns: 1fr;
+  }
+
+  .vienna-timeline-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #viennaMap {
+    min-height: 460px;
+  }
+}
+
+@media (max-width: 680px) {
+  .vienna-timeline-grid {
+    grid-template-columns: 1fr;
+  }
+}
