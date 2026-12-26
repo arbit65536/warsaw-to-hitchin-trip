@@ -2278,3 +2278,101 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+/* Chalk Cliffs & Coastal Day Trips Page */
+#cliffsMap {
+  width: 100%;
+  flex: 1;
+  min-height: 620px;
+  z-index: 1;
+}
+
+.cliffs-cal-strip {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tour-vs-diy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin-top: 0.4rem;
+}
+
+.cliff-kv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--text);
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.7rem 0.85rem;
+  margin-bottom: 0.8rem;
+}
+
+.cliff-kv-list span {
+  color: var(--text-muted);
+}
+
+.cliff-bullet-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.52;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cliff-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cliff-timeline-row {
+  display: grid;
+  grid-template-columns: 98px 1fr;
+  gap: 0.65rem;
+  align-items: start;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.cliff-time-pill {
+  display: inline-block;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.22rem 0.45rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+@media (max-width: 1080px) {
+  #cliffsMap {
+    min-height: 460px;
+  }
+
+  .cliffs-cal-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tour-vs-diy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .cliffs-cal-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .cliff-timeline-row {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}

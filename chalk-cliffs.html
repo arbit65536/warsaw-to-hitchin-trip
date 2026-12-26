@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chalk Cliffs &amp; Coastal Day Trips (Mon Dec 28 – Thu Dec 31, 2026) | Car-Free Winter Guide</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared 4-Page Navigation Bar -->
+  <nav class="phase-nav" aria-label="Trip Phase Navigation">
+    <div class="container phase-nav-inner">
+      <a class="phase-brand" href="chalk-cliffs.html">Warsaw &rarr; Hitchin Atlas</a>
+      <div class="phase-links">
+        <a href="chalk-cliffs.html" class="phase-link active" aria-current="page">Chalk Cliffs &amp; Coast (Dec 28–31)</a>
+        <a href="hitchin-phase2.html" class="phase-link">Phase 2: From Hitchin (Dec 23–27)</a>
+        <a href="vienna-plan.html" class="phase-link">Vienna &rarr; Hitchin Plan</a>
+        <a href="index.html" class="phase-link">Ferry/Bus Atlas</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-top-row">
+        <span class="pill-badge">Weekdays • Mon Dec 28 – Thu Dec 31, 2026 • Same-Day Return</span>
+        <span class="pill-badge pill-docs">100% Car-Free • Guided Tours (Viator/GYG) + DIY Rail &amp; Bus</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Seven Sisters &amp; Chalk Cliffs<br /><span>Same-Day Winter Trips (Before the 15:57 Sunset!)</span></h1>
+          <p class="hero-subtitle">
+            Six spectacular white chalk-cliff and Jurassic Coast day trips you can do from <strong>London or Hitchin without a car</strong> — comparing <strong>pre-planned Viator / GetYourGuide / Rabbie's guided tours</strong> side-by-side with <strong>DIY trains &amp; coastal buses</strong>, timed strictly so you finish outdoor cliff trails <strong>before ~15:00 GMT dusk</strong> and dodge late-December rail engineering works.
+          </p>
+        </div>
+
+        <div class="hero-kpi-grid">
+          <div class="kpi-card kpi-urgent">
+            <span class="kpi-label">Winter Sunset Rule</span>
+            <strong class="kpi-value">~15:57 GMT</strong>
+            <span class="kpi-sub">Wrap up cliff trails by 15:00 GMT</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Fastest &amp; Safest Rail</span>
+            <strong class="kpi-value">1h 06m HS1</strong>
+            <span class="kpi-sub">Dover Cliffs • Zero Redhill works</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Guided Tours From</span>
+            <strong class="kpi-value">£75 – £129</strong>
+            <span class="kpi-sub">Viator / GYG • Free 24h cancel</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Best Weather/Rail Days</span>
+            <strong class="kpi-value">Tue 29 &amp; Wed 30</strong>
+            <span class="kpi-sub">Full daytime trains &amp; Coaster 12</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Dec 28–31 Daylight & Rail Engineering Calendar -->
+    <section class="card controls-bar" aria-label="Dec 28 to 31 Daylight and Rail Engineering Calendar">
+      <div class="controls-header">
+        <div>
+          <h2>Dec 28–31 Daylight &amp; UK Rail Engineering Calendar</h2>
+          <p>
+            <strong>Sunset is 15:57–16:00 GMT</strong> (cliffs feel dark after <strong>~15:15</strong>). Watch two live festive rail works: <strong>Redhill is closed (Dec 20–Jan 3)</strong> adding +15 min to Sussex trains, and <strong>Mon Dec 28 is a Bank Holiday</strong> (Charing Cross/Waterloo works — use St Pancras HS1 or a guided coach!). Click any weekday to filter:
+          </p>
+        </div>
+        <div class="phase2-mini-controls">
+          <div class="segmented" id="cliffsCurrencyToggle" role="group" aria-label="Currency">
+            <button type="button" data-currency="GBP" class="active">GBP (£)</button>
+            <button type="button" data-currency="EUR">EUR (€)</button>
+            <button type="button" data-currency="PLN">PLN (zł)</button>
+          </div>
+          <label class="railcard-toggle">
+            <input type="checkbox" id="cliffsRailcardToggle" />
+            <span>UK Railcard (-33% DIY rail)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="calendar-strip cliffs-cal-strip" id="cliffsCalendarStrip"></div>
+    </section>
+
+    <!-- Interactive Coastal Map & Options List -->
+    <section class="atlas-section" aria-label="Interactive Chalk Cliffs Map">
+      <div class="section-head">
+        <div>
+          <h2>Southern England Chalk Cliffs Map (6 Same-Day Options)</h2>
+          <p>Click any route line, coastal pin, or card to inspect exact daylight walk windows, Guided Tour vs DIY fares, and transport alerts.</p>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="btn-outline" id="cliffsResetBtn">Show All 6 Coastlines</button>
+        </div>
+      </div>
+
+      <div class="filter-sort-bar">
+        <div class="filter-pills" id="cliffsModeFilterPills" role="group" aria-label="Filter by travel style">
+          <button type="button" data-mode="all" class="active">All 6 Options</button>
+          <button type="button" data-mode="tour-best">Best Guided Tours</button>
+          <button type="button" data-mode="diy-easy">Easiest DIY (HS1 / Bus)</button>
+          <button type="button" data-mode="easy-walk">Easy / Low-Climb Walks</button>
+        </div>
+
+        <div class="sort-control">
+          <label for="cliffsSortSelect">Sort By</label>
+          <select id="cliffsSortSelect">
+            <option value="default" selected>Recommended Order</option>
+            <option value="time-asc">Travel Time: Shortest First</option>
+            <option value="diy-asc">DIY Fare: Lowest First</option>
+            <option value="tour-asc">Guided Tour: Lowest First</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="atlas-grid">
+        <div class="route-cards-col" id="cliffsCardsContainer"></div>
+
+        <div class="map-col card">
+          <div id="cliffsMap" aria-label="Interactive map of Southern England chalk cliffs from Hitchin and London"></div>
+          <div class="map-legend">
+            <span class="legend-item"><i class="line-solid"></i> Fast Rail / Train + Bus (DIY &amp; Tour)</span>
+            <span class="legend-item"><i class="line-coach"></i> Guided Coach Strongly Preferred (Dorset)</span>
+            <span class="legend-item"><i class="dot-major"></i> Hitchin &amp; London Departures</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Guided Tour vs DIY Daylight Explorer -->
+    <section class="card itinerary-section" id="cliffsDetailSection" aria-label="Guided Tour vs DIY Explorer">
+      <div class="itinerary-top">
+        <div>
+          <h2>Guided Tour vs DIY Public Transport &amp; Daylight Timeline</h2>
+          <p>Side-by-side comparison for every destination: pre-planned tour operators, exact DIY train+bus times before the 15:00 cliff cutoff, photos, and verified links.</p>
+        </div>
+        <div class="itinerary-tabs" id="cliffsDetailTabs" role="tablist"></div>
+      </div>
+      <div id="cliffsDetailContent"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      Chalk Cliffs &amp; Coastal Day Trips (Dec 28–31, 2026) • <a href="hitchin-phase2.html">Phase 2: From Hitchin</a> • <a href="index.html">Warsaw &rarr; Hitchin Atlas</a>
+    </p>
+  </footer>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close photo">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCredit"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="cliffs-data.js"></script>
+  <script src="cliffs-app.js"></script>
+</body>
+</html>
