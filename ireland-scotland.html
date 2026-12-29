@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2-Day Ireland, Northern Ireland &amp; Edinburgh Options (Dec 29 – Jan 1) | Live Weather &amp; Fares</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Shared 5-Page Navigation Bar -->
+  <nav class="phase-nav" aria-label="Trip Phase Navigation">
+    <div class="container phase-nav-inner">
+      <a class="phase-brand" href="ireland-scotland.html">Warsaw &rarr; Hitchin Atlas</a>
+      <div class="phase-links">
+        <a href="ireland-scotland.html" class="phase-link active" aria-current="page">2-Day Ireland &amp; Edinburgh (Dec 29–Jan 1)</a>
+        <a href="chalk-cliffs.html" class="phase-link">Chalk Cliffs (Dec 28–31)</a>
+        <a href="hitchin-phase2.html" class="phase-link">Hitchin Day Trips</a>
+        <a href="vienna-plan.html" class="phase-link">Vienna Plan</a>
+        <a href="index.html" class="phase-link">Ferry/Bus Atlas</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-top-row">
+        <span class="pill-badge">LIVE DEC 29–31 / JAN 1 • Leave Hitchin ASAP Tonight!</span>
+        <span class="pill-badge pill-docs">UK Visa + Ireland SSVWP (Extended to Mar 31, 2027)</span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>2-Day Ireland, Northern Ireland &amp; Edinburgh<br /><span>Weather-Smart Itineraries Leaving Tonight</span></h1>
+          <p class="hero-subtitle">
+            All <strong>5 fast 2-day options</strong> from <strong>Hitchin / Luton / Stevenage</strong> compared side-by-side with <strong>live-verified Dec 29–31 flights, trains &amp; hostels</strong>, real <strong>Met Office &amp; Met Éireann weather</strong> (why East/North Ireland beats hail-lashed Cliffs of Moher this week!), and exact <strong>UK Visitor Visa / Ireland SSVWP</strong> border rules.
+          </p>
+        </div>
+
+        <div class="hero-kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Live Tonight to Belfast</span>
+            <strong class="kpi-value">£71 LTN</strong>
+            <span class="kpi-sub">18:40 Luton &rarr; 19:55 BFS • easyJet</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Live Tonight to Edinburgh</span>
+            <strong class="kpi-value">£50.20 SVG</strong>
+            <span class="kpi-sub">19:55 Stevenage • Castle Rock £27!</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Ireland SSVWP Status</span>
+            <strong class="kpi-value">Valid ✓</strong>
+            <span class="kpi-sub">Extended to Mar 31, 2027 (via UK)</span>
+          </div>
+          <div class="kpi-card kpi-urgent">
+            <span class="kpi-label">Dec 30–31 Weather Alert</span>
+            <strong class="kpi-value">Skip West Coast</strong>
+            <span class="kpi-sub">Hail/gales at Moher; East/North drier</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Live Dec 30-31 Regional Weather Strip -->
+    <section class="card controls-bar" aria-label="Dec 30 to 31 Live Regional Weather Outlook">
+      <div class="controls-header">
+        <div>
+          <h2>Dec 30–31 Live Regional Weather Outlook (Met Office &amp; Met Éireann)</h2>
+          <p>
+            Cold wintry air hits Ireland &amp; Scotland on Dec 30–31. <strong>Best weather pairing:</strong> Giant's Causeway on <strong>Wed Dec 30</strong> (sunny spells, 6–8&deg;C) + Dublin / Howth Cliffs on <strong>Thu Dec 31 AM</strong> (dry &amp; sunny early!). Avoid the exposed Atlantic West Coast (Cliffs of Moher) unless prepared for gusts &amp; hail.
+          </p>
+        </div>
+        <div class="phase2-mini-controls">
+          <div class="segmented" id="isCurrencyToggle" role="group" aria-label="Currency">
+            <button type="button" data-currency="GBP" class="active">GBP (£)</button>
+            <button type="button" data-currency="EUR">EUR (€)</button>
+            <button type="button" data-currency="PLN">PLN (zł)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="calendar-strip cliffs-cal-strip" id="isWeatherStrip"></div>
+    </section>
+
+    <!-- Interactive Multi-Leg Map & Itinerary Cards -->
+    <section class="atlas-section" aria-label="Interactive 2-Day Ireland and Scotland Map">
+      <div class="section-head">
+        <div>
+          <h2>Compare All 5 Two-Day Itineraries (Dec 29 &rarr; Dec 31 / Jan 1)</h2>
+          <p>Click any route line, coastal pin, or card to inspect exact live flight/train legs, weather score, SSVWP visa rules, and total budget.</p>
+        </div>
+        <div class="map-actions">
+          <button type="button" class="btn-outline" id="isResetBtn">Show All 5 Loops</button>
+        </div>
+      </div>
+
+      <div class="filter-sort-bar">
+        <div class="filter-pills" id="isFilterPills" role="group" aria-label="Filter itineraries">
+          <button type="button" data-filter="all" class="active">All 5 Options</button>
+          <button type="button" data-filter="ireland">Ireland + Northern Ireland</button>
+          <button type="button" data-filter="uk-only">UK Domestic Only (0 Border)</button>
+          <button type="button" data-filter="best-weather">Best Weather Dec 30–31</button>
+        </div>
+
+        <div class="sort-control">
+          <label for="isSortSelect">Sort By</label>
+          <select id="isSortSelect">
+            <option value="default" selected>Recommended Order</option>
+            <option value="cost-asc">Total Cost: Lowest First</option>
+            <option value="transit-asc">Transit Time: Shortest First</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="atlas-grid">
+        <div class="route-cards-col" id="isCardsContainer"></div>
+
+        <div class="map-col card">
+          <div id="isMap" aria-label="Interactive map of 2-day Ireland, Northern Ireland and Edinburgh loops"></div>
+          <div class="map-legend">
+            <span class="legend-item"><i class="line-solid"></i> Recommended Weather-Matched Loop</span>
+            <span class="legend-item"><i class="line-coach"></i> High Weather Risk (Cliffs of Moher)</span>
+            <span class="legend-item"><i class="dot-major"></i> Hitchin / Luton / Stevenage Base</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Day-by-Day Explorer -->
+    <section class="card itinerary-section" id="isDetailSection" aria-label="Detailed 2-Day Itinerary Explorer">
+      <div class="itinerary-top">
+        <div>
+          <h2>Step-by-Step 2-Day Schedule, Visa Notes &amp; Booking Links</h2>
+          <p>Exact live flights, trains, 1-night hostels/hotels, guided day tours, and direct pre-filled booking links for Dec 29–Jan 1.</p>
+        </div>
+        <div class="itinerary-tabs" id="isDetailTabs" role="tablist"></div>
+      </div>
+      <div id="isDetailContent"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      2-Day Ireland, Northern Ireland &amp; Edinburgh Planner (Dec 29 – Jan 1) • <a href="chalk-cliffs.html">Chalk Cliffs (Dec 28–31)</a> • <a href="index.html">Warsaw &rarr; Hitchin Atlas</a>
+    </p>
+  </footer>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div id="photoLightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close photo">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxDesc"></p>
+        <span id="lightboxCredit"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="ireland-scotland-data.js"></script>
+  <script src="ireland-scotland-app.js"></script>
+</body>
+</html>

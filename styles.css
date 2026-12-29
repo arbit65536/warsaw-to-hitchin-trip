@@ -2280,7 +2280,8 @@ p {
 }
 
 /* Chalk Cliffs & Coastal Day Trips Page */
-#cliffsMap {
+#cliffsMap,
+#isMap {
   width: 100%;
   flex: 1;
   min-height: 620px;
@@ -2353,7 +2354,8 @@ p {
 }
 
 @media (max-width: 1080px) {
-  #cliffsMap {
+  #cliffsMap,
+  #isMap {
     min-height: 460px;
   }
 
@@ -2364,6 +2366,22 @@ p {
   .tour-vs-diy-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.is-card-thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin: 0.55rem 0 0.65rem;
+}
+
+.is-card-thumb {
+  width: 100%;
+  height: 82px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  display: block;
 }
 
 @media (max-width: 680px) {
